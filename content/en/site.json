@@ -14,7 +14,6 @@
   "language_label": "Language",
   "nav": {
     "how": "How it works",
-    "pricing": "Pricing",
     "faq": "FAQ"
   },
   "updated": "Last updated:",
@@ -146,41 +145,6 @@
         "Purchases handled by Apple"
       ],
       "link": "Read the privacy policy"
-    },
-    "pricing": {
-      "heading": "Pricing",
-      "intro": "Start free. Upgrade to Chesstadum Plus when you want the full training.",
-      "free_title": "Free",
-      "free_items": [
-        "Import your chess.com and lichess games",
-        "Full game reviews with explanations",
-        "Your weakness profile",
-        "Three daily puzzles and the widget",
-        "Challenge a Friend"
-      ],
-      "plus_title": "Chesstadum Plus",
-      "plus_items": [
-        "The daily session aimed at your weak spots",
-        "Guess the Turning Point, Can I Take It? and Finish the Win",
-        "Rated, Streak and Rush puzzles"
-      ],
-      "plans": [
-        {
-          "name": "Yearly",
-          "price": "$14.99",
-          "period": "per year",
-          "note": "Starts with a 7-day free trial. Cancel anytime in Settings.",
-          "tag": "7-day free trial",
-          "featured": true
-        },
-        {
-          "name": "Lifetime",
-          "price": "$39.99",
-          "period": "once",
-          "note": "One purchase, no subscription."
-        }
-      ],
-      "fine_print": "Prices are in US dollars; the App Store shows the price for your country. The trial turns into the yearly subscription unless you cancel at least 24 hours before it ends. The subscription renews automatically unless you cancel it at least 24 hours before the end of the current period, and you can manage or cancel it in your App Store account settings. See the <a href=\"{terms}\">Terms of Use</a>."
     },
     "faq": {
       "heading": "Questions",

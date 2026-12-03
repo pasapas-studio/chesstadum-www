@@ -107,7 +107,7 @@ def layout(lang, page, t, title, description, body, page_class=""):
     nav = t["nav"]
     home = page_path(lang, "index")
     header_links = "".join(
-        f'<a href="{home}#{anchor}">{esc(nav[anchor])}</a>' for anchor in ("how", "pricing", "faq"))
+        f'<a href="{home}#{anchor}">{esc(nav[anchor])}</a>' for anchor in ("how", "faq"))
     footer_links = "".join(
         f'<a href="{page_path(lang, p)}">{esc(t["footer"][p])}</a>' for p in PAGES)
     full_title = title if page == "index" else f'{title} · Chesstadum'
@@ -202,14 +202,6 @@ def home(lang, t):
         f'<h3>{esc(m["name"])}</h3><p class="mentor-tagline">{esc(m["tagline"])}</p><p>{esc(m["text"])}</p></li>'
         for m in h["mentors"]["items"])
     privacy_points = "".join(f"<li>{esc(p)}</li>" for p in h["privacy"]["points"])
-    free_items = "".join(f"<li>{esc(x)}</li>" for x in h["pricing"]["free_items"])
-    plus_items = "".join(f"<li>{esc(x)}</li>" for x in h["pricing"]["plus_items"])
-    plans = "".join(
-        f'<div class="plan{" plan-featured" if p.get("featured") else ""}">'
-        + (f'<p class="plan-tag">{esc(p["tag"])}</p>' if p.get("tag") else "")
-        + f'<h3>{esc(p["name"])}</h3><p class="price"><span class="amount">{esc(p["price"])}</span> <span class="period">{esc(p["period"])}</span></p>'
-        f'<p class="plan-note">{esc(p["note"])}</p></div>'
-        for p in h["pricing"]["plans"])
     faq = "".join(
         f'<details><summary>{esc(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>'
         for q in h["faq"]["items"])
@@ -259,18 +251,6 @@ def home(lang, t):
       <ul class="ticks">{privacy_points}</ul>
       <p><a class="text-link" href="{page_path(lang, 'privacy')}">{esc(h['privacy']['link'])}</a></p>
     </div>
-  </div>
-</section>
-
-<section class="band" id="pricing" aria-labelledby="pricing-title">
-  <div class="wrap">
-    <h2 id="pricing-title">{esc(h['pricing']['heading'])}</h2>
-    <p class="section-intro">{esc(h['pricing']['intro'])}</p>
-    <div class="pricing">
-      <div class="tier tier-free"><h3>{esc(h['pricing']['free_title'])}</h3><ul class="ticks">{free_items}</ul></div>
-      <div class="tier tier-plus"><h3>{esc(h['pricing']['plus_title'])}</h3><ul class="ticks">{plus_items}</ul><div class="plans">{plans}</div></div>
-    </div>
-    <p class="pricing-fine">{h['pricing']['fine_print']}</p>
   </div>
 </section>
 

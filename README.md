@@ -47,7 +47,7 @@ app, set `"firebase": true` under `flags` in `config.json`. Each privacy policy 
 for both states between `<!--if:firebase-->` and `<!--if:!firebase-->` markers. Check that text
 against what the app actually sends, and update the App Store privacy answers at the same time.
 
-**Change prices or legal text.** Prices are in `site.json` (`home.pricing`) and in the terms.
+**Change legal text.** The site names no prices: the App Store shows them, so a price change needs no site update.
 Update the "Last updated" date in a legal page's JSON comment when its text changes. The English
 version prevails, so change English first, then French and Spanish.
 

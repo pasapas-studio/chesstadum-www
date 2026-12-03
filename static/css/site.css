@@ -184,23 +184,6 @@ section { padding: 64px 0; }
 .text-link { font-weight: 800; }
 @media (min-width: 760px) { .privacy-row { grid-template-columns: 220px 1fr; gap: 48px; } .privacy-art { width: 200px; } }
 
-.pricing { display: grid; gap: 18px; }
-.tier { background: var(--card); border: 2px solid var(--border); border-radius: var(--radius); box-shadow: 0 4px 0 var(--border-strong); padding: 26px; }
-.tier-plus { border-color: var(--royal); box-shadow: 0 4px 0 #6A3F9E; }
-.tier-plus h3 { color: var(--royal-ink); }
-.plans { display: grid; gap: 14px; margin-top: 18px; }
-.plan { border: 2px solid var(--border); border-radius: 16px; padding: 18px; background: var(--surface); }
-.plan-featured { background: var(--royal-soft); border-color: var(--royal); }
-.plan h3 { font-size: 1.05rem; margin-bottom: 4px; color: var(--ink); }
-.plan-tag { display: inline-block; margin: 0 0 8px; font-size: 0.8rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gold-ink); background: var(--gold-soft); border-radius: 999px; padding: 3px 10px; }
-.price { margin: 0 0 6px; }
-.amount { font-size: 2rem; font-weight: 900; }
-.period { color: var(--ink-2); font-weight: 800; }
-.plan-note { color: var(--ink-2); margin: 0; font-size: 0.95rem; }
-.pricing-fine { color: var(--ink-2); font-size: 0.9rem; margin-top: 22px; max-width: 80ch; }
-@media (min-width: 760px) { .plans { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 900px) { .pricing { grid-template-columns: 0.8fr 1.2fr; align-items: start; } }
-
 .faq { display: grid; gap: 12px; }
 details { background: var(--card); border: 2px solid var(--border); border-radius: 16px; box-shadow: 0 3px 0 var(--border-strong); }
 summary { cursor: pointer; list-style: none; padding: 16px 52px 16px 20px; font-weight: 800; position: relative; }
