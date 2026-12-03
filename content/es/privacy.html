@@ -7,7 +7,12 @@
     <li>No hay cuenta de Chesstadum ni servidor de Chesstadum. Nunca recibimos tus partidas ni tus datos de entrenamiento.</li>
     <li>Tus partidas se descargan directamente de chess.com y lichess, con los usuarios que escribes, y se analizan en tu iPhone.</li>
     <li>Las compras pasan por Apple. RevenueCat las comprueba por nosotros con un identificador aleatorio y anónimo.</li>
+<!--if:!firebase-->
     <li>La app no tiene anuncios, analíticas, informes de fallos ni rastreo.</li>
+<!--endif-->
+<!--if:firebase-->
+    <li>Sin anuncios ni rastreo. Los informes de fallos nos ayudan a corregir errores, y puedes desactivarlos. Las estadísticas de uso anónimas solo se envían si lo permites.</li>
+<!--endif-->
   </ul>
 </div>
 
@@ -34,7 +39,12 @@
 <ul>
   <li>No tenemos cuentas y no te pedimos nombre, correo electrónico, teléfono ni ubicación.</li>
   <li>La app no accede a tus contactos, fotos, cámara, micrófono ni ubicación.</li>
+<!--if:!firebase-->
   <li>La app no incluye software de publicidad, analíticas, informes de fallos ni atribución, y no usa el identificador de publicidad.</li>
+<!--endif-->
+<!--if:firebase-->
+  <li>La app no incluye software de publicidad ni de atribución y no usa el identificador de publicidad. Sus únicas herramientas de informes de fallos y estadísticas de uso son las dos descritas en la sección 7.</li>
+<!--endif-->
   <li>No te rastreamos entre apps ni sitios web, y no vendemos ni compartimos datos personales.</li>
 </ul>
 
@@ -43,14 +53,13 @@
 <p>Chesstadum no incluye actualmente ninguna herramienta de informes de fallos ni de estadísticas de uso. Si las añadimos en una versión futura, actualizaremos esta política, y la información de privacidad del App Store, antes de publicar esa versión.</p>
 <!--endif-->
 <!--if:firebase-->
-<div class="planned">
-<p>Chesstadum usa dos servicios de Google para que la app funcione bien:</p>
+<p>Chesstadum usa dos servicios de Google, ambos parte de Firebase. Los widgets y la extensión para compartir no los incluyen.</p>
 <ul>
-  <li><strong>Firebase Crashlytics</strong> recoge informes de fallos cuando la app se cierra de forma inesperada: la traza de ejecución, el modelo del dispositivo, las versiones del sistema y de la app, y un identificador de instalación aleatorio. Solo los usamos para encontrar y corregir errores.</li>
-  <li><strong>Google Analytics para Firebase</strong> recoge estadísticas de uso, como las pantallas que se abren y las funciones que se usan, junto con el modelo del dispositivo, las versiones del sistema y de la app, el país y un identificador de instancia aleatorio. Solo las usamos para entender cómo se usa la app y mejorarla.</li>
+  <li><strong>Firebase Crashlytics</strong> está activado por defecto. Cuando la app se cierra de forma inesperada, envía un informe de fallo: la traza de ejecución, el modelo del dispositivo, las versiones del sistema y de la app, un identificador de instalación aleatorio, la pantalla abierta y si el motor de ajedrez estaba trabajando. Solo usamos estos informes para encontrar y corregir errores. Puedes desactivarlos en la app, en Perfil, Privacidad, Enviar informes de fallos.</li>
+  <li><strong>Google Analytics para Firebase</strong> está desactivado salvo que lo permitas, en la pantalla final de la configuración inicial o más tarde en Perfil, Privacidad, Compartir estadísticas de uso. Cuando está activado, la app envía estadísticas de uso anónimas: cuando terminas la configuración inicial, importas partidas (solo cuántas), abres una revisión, empiezas o terminas una sesión diaria o un modo de entrenamiento, resuelves un problema, alcanzas un hito de racha, ves la oferta de Plus, empiezas o completas una compra (solo el plan, no el precio), respondes al problema del widget o abres un recordatorio. Google Analytics añade el modelo del dispositivo, las versiones del sistema y de la app, las sesiones de la app, un identificador de instancia aleatorio y una ubicación aproximada, como el país, que Google deduce de tu dirección IP. Solo usamos estas estadísticas para entender cómo se usa la app y mejorarla. Si las desactivas, el envío se detiene y se restablecen el identificador y las estadísticas guardados en tu dispositivo.</li>
 </ul>
-<p>Ninguno de los dos se usa para publicidad ni para rastrearte en apps y sitios web de otras empresas, y ninguno recibe tus partidas, tus usuarios de ajedrez, tu nombre ni tu correo electrónico. No se recogen identificadores de publicidad. Google trata estos datos por cuenta nuestra según las <a href="https://firebase.google.com/terms/data-processing-terms">condiciones de tratamiento de datos de Firebase</a>; consulta <a href="https://firebase.google.com/support/privacy">Privacidad y seguridad en Firebase</a>. Los informes de fallos se conservan 90 días. Nuestra base legal es nuestro interés legítimo en mantener la app fiable.</p>
-</div>
+<p>Ninguno de los dos recibe tus partidas, tus jugadas, tus usuarios de ajedrez, tu nombre ni tu correo electrónico, y ninguno recibe un identificador de usuario. Ninguno se usa para publicidad ni para rastrearte en apps y sitios web de otras empresas: no se recoge el identificador de publicidad (IDFA), y las señales de consentimiento publicitario siempre se marcan como «denegado». Google trata estos datos por cuenta nuestra según las <a href="https://firebase.google.com/terms/data-processing-terms">condiciones de tratamiento de datos de Firebase</a>; consulta <a href="https://firebase.google.com/support/privacy">Privacidad y seguridad en Firebase</a>. Los informes de fallos se conservan 90 días y las estadísticas de uso, 2 meses.</p>
+<p>En el App Store, esto se declara como «Datos no vinculados a ti»: Diagnóstico, Identificadores, Datos de uso y Ubicación, además de Compras.</p>
 <!--endif-->
 
 <h2>8. Este sitio web</h2>
@@ -61,23 +70,36 @@
 
 <h2>10. Bases legales (RGPD)</h2>
 <p>Para los pocos datos personales que tratamos, somos el responsable del tratamiento. Nos basamos en:</p>
+<!--if:!firebase-->
 <ul>
   <li><strong>la ejecución de un contrato</strong> para comprobar tus compras y desbloquear Chesstadum Plus, a través de RevenueCat, que actúa como encargado del tratamiento;</li>
   <li><strong>el interés legítimo</strong> para responder a tus correos y proteger este sitio web.</li>
 </ul>
 <p>RevenueCat y GitHub tienen su sede en Estados Unidos. Las transferencias de datos personales a estos servicios se basan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea.</p>
+<!--endif-->
+<!--if:firebase-->
+<ul>
+  <li><strong>la ejecución de un contrato</strong> para comprobar tus compras y desbloquear Chesstadum Plus, a través de RevenueCat, que actúa como encargado del tratamiento;</li>
+  <li><strong>el interés legítimo</strong> para responder a tus correos, proteger este sitio web y encontrar y corregir fallos a través de Firebase Crashlytics. Puedes oponerte a los informes de fallos en cualquier momento desactivándolos en la app;</li>
+  <li><strong>tu consentimiento</strong> para las estadísticas de uso a través de Google Analytics para Firebase. Puedes retirarlo en cualquier momento en la app, sin que afecte a lo enviado antes.</li>
+</ul>
+<p>RevenueCat y Google, que actúan como encargados del tratamiento, y GitHub tienen su sede en Estados Unidos. Las transferencias de datos personales a estos servicios se basan en el Marco de Privacidad de Datos UE-EE. UU. o en las cláusulas contractuales tipo de la Comisión Europea.</p>
+<!--endif-->
 
 <h2>11. Plazos de conservación</h2>
-<p>Los datos de la app se quedan en tu dispositivo hasta que los eliminas (ver más abajo). RevenueCat conserva los registros de compras anónimos mientras sean necesarios para validar compras y cumplir obligaciones contables y legales, y los elimina cuando se lo pedimos. Conservamos los correos como se indica arriba.</p>
+<p>Los datos de la app se quedan en tu dispositivo hasta que los eliminas (ver más abajo). RevenueCat conserva los registros de compras anónimos mientras sean necesarios para validar compras y cumplir obligaciones contables y legales, y los elimina cuando se lo pedimos. Conservamos los correos como se indica arriba.<!--if:firebase--> Firebase Crashlytics conserva los informes de fallos 90 días, y Google Analytics conserva las estadísticas de uso 2 meses.<!--endif--></p>
 
 <h2>12. Tus derechos</h2>
 <p>Según dónde vivas, puedes tener derecho a acceder a tus datos personales, rectificarlos, suprimirlos o exportarlos, a oponerte a su uso o limitarlo, y a retirar tu consentimiento. Como Chesstadum guarda tus datos en tu dispositivo, puedes ver y eliminar casi todo tú mismo. Para lo demás, como el registro de compras anónimo que guarda RevenueCat, escribe a <a href="mailto:{email}">{email}</a>. Puede que necesitemos tu ayuda para encontrarlo, por ejemplo con los datos del pedido de tu recibo de Apple, porque no sabemos quiénes son nuestros usuarios. También tienes derecho a presentar una reclamación ante tu autoridad de protección de datos, como la AEPD en España.</p>
 <h3>Residentes en California (CCPA/CPRA)</h3>
-<p>En los últimos 12 meses, la única categoría de información personal recogida a través de la app ha sido información comercial (historial de compras), a través de RevenueCat, con el fin de prestar las compras que hiciste. No vendemos ni compartimos información personal, tal como se definen esos términos en la ley de California, y no usamos ni divulgamos información personal sensible. Tienes derecho a saber qué recogemos, a pedirnos que lo eliminemos o corrijamos, y a no ser discriminado por ejercer estos derechos. Escríbenos para hacer una solicitud.</p>
+<!--if:!firebase--><p>En los últimos 12 meses, la única categoría de información personal recogida a través de la app ha sido información comercial (historial de compras), a través de RevenueCat, con el fin de prestar las compras que hiciste.<!--endif--><!--if:firebase--><p>A través de la app, recogemos información comercial (historial de compras), a través de RevenueCat, para prestar las compras que haces; identificadores del dispositivo e información de diagnóstico (informes de fallos), a través de Firebase Crashlytics, para corregir errores; y, solo si lo permites, información de uso de la app, un identificador del dispositivo y una ubicación aproximada, a través de Google Analytics para Firebase, para mejorar la app.<!--endif--> No vendemos ni compartimos información personal, tal como se definen esos términos en la ley de California, y no usamos ni divulgamos información personal sensible. Tienes derecho a saber qué recogemos, a pedirnos que lo eliminemos o corrijamos, y a no ser discriminado por ejercer estos derechos. Escríbenos para hacer una solicitud.</p>
 
 <h2>13. Eliminar tus datos</h2>
 <ul>
   <li>Para quitar una cuenta de chess.com o lichess con sus partidas y revisiones, abre Perfil en la app y quita la cuenta.</li>
+<!--if:firebase-->
+  <li>Para detener los informes de fallos o las estadísticas de uso, desactívalos en la app, en Perfil, Privacidad. Desactivar las estadísticas de uso también restablece el identificador y las estadísticas guardados para ellas en tu dispositivo.</li>
+<!--endif-->
   <li>Para eliminarlo todo, elimina la app. Esto también borra los datos compartidos con sus widgets y su extensión para compartir.</li>
   <li>Las copias de seguridad de tu iPhone las gestiona Apple: puedes eliminarlas en Ajustes o en tu ordenador.</li>
   <li>Eliminar la app no cancela una suscripción; consulta <a href="{support}">Soporte</a> para gestionarla.</li>
