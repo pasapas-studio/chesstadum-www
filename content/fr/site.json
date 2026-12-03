@@ -5,9 +5,9 @@
   "badge_locale": "fr-fr",
   "badge_width": 171,
   "badge_alt": "Télécharger dans l’App Store",
-  "tagline": "Joue plus fort aux échecs.",
-  "line": "Apprends de tes propres parties et sache quoi travailler ensuite.",
-  "og_alt": "Chesstadum : Joue plus fort aux échecs.",
+  "tagline": "Progresse aux échecs.",
+  "line": "Tes parties ont beaucoup à t’apprendre. Chesstadum en tire les leçons pour toi.",
+  "og_alt": "Chesstadum : progresse aux échecs.",
   "skip": "Aller au contenu",
   "home_label": "Accueil Chesstadum",
   "nav_label": "Principal",
@@ -20,7 +20,7 @@
   "english_prevails": "Cette traduction est fournie à titre informatif. En cas de différence avec la <a href=\"{url}\">version anglaise</a>, c’est la version anglaise qui prévaut.",
   "footer": {
     "label": "Pied de page",
-    "tagline": "Joue plus fort aux échecs.",
+    "tagline": "Progresse aux échecs.",
     "privacy": "Politique de confidentialité",
     "terms": "Conditions d’utilisation",
     "support": "Assistance",
@@ -50,7 +50,7 @@
     },
     "how": {
       "heading": "Comment ça marche",
-      "intro": "Trois étapes, et l’entraînement porte sur tes parties, pas sur celles des autres.",
+      "intro": "Trois étapes, et tu t’entraînes sur tes parties, pas sur celles des autres.",
       "steps": [
         {
           "title": "Ajoute ton pseudo",
@@ -72,7 +72,7 @@
         {
           "screen": "02-review",
           "eyebrow": "Analyse de partie",
-          "title": "Comprends pourquoi c’est brillant",
+          "title": "Comprends chacun de tes coups",
           "text": "Chaque coup classé, du coup brillant à la gaffe, avec la barre d’évaluation et le graphique que tu connais. Des explications claires montrent le coup joué, la réponse qui le réfute et la meilleure suite.",
           "points": [
             "La précision des deux joueurs",
@@ -89,18 +89,18 @@
           "screen": "04-puzzles",
           "eyebrow": "Puzzles",
           "title": "100 000 puzzles, hors ligne",
-          "text": "Des puzzles classés avec ton propre classement, Série, où une seule erreur t’arrête, Rush contre la montre, et trois puzzles du jour. Les positions de tes parties s’ajoutent au mélange."
+          "text": "Des puzzles classés avec ton propre classement, Série, où une seule erreur t’arrête, Rush contre la montre, et trois puzzles du jour. Les positions de tes propres parties s’invitent dans le lot."
         },
         {
           "screen": "05-weakness",
           "eyebrow": "Profil de faiblesses",
-          "title": "Sache quoi travailler ensuite",
-          "text": "Conversion des positions gagnantes, combativité dans les positions perdues, gaffes en manque de temps, tactiques manquées, précision dans l’ouverture et par phase de jeu, mesurées sur tes parties récentes, avec le nombre de parties derrière chaque chiffre."
+          "title": "Cible tes vrais points faibles",
+          "text": "Conversion des positions gagnantes, combativité dans les positions perdues, gaffes en zeitnot, tactiques manquées, précision dans l’ouverture et par phase de jeu, mesurées sur tes parties récentes, avec le nombre de parties derrière chaque chiffre."
         },
         {
           "screen": "06-homescreen",
           "eyebrow": "Widgets",
-          "title": "Résous depuis ton écran d’accueil",
+          "title": "Résous sans ouvrir l’app",
           "text": "Des widgets pour l’écran d’accueil et l’écran verrouillé, dont un puzzle du jour que tu résous directement dans le widget. Un rappel le matin et ta série t’aident à garder le rythme."
         },
         {
@@ -119,7 +119,7 @@
           "id": "knight",
           "name": "Le Cavalier",
           "tagline": "Va droit au but.",
-          "text": "Joueur et rapide, c’est le visage de Chesstadum."
+          "text": "Joueur et vif, c’est la mascotte de Chesstadum."
         },
         {
           "id": "grandmaster",
@@ -131,7 +131,7 @@
           "id": "coach",
           "name": "Le Coach",
           "tagline": "Gros encouragements, exercices express.",
-          "text": "Plein d’énergie, un chrono autour du cou, et toujours une répétition de plus."
+          "text": "Plein d’énergie, un chrono autour du cou, et toujours un exercice de plus à te proposer."
         }
       ]
     },
@@ -159,7 +159,7 @@
         },
         {
           "q": "Pourquoi une analyse prend-elle un peu de temps ?",
-          "a": "Un vrai moteur d’échecs analyse chaque coup sur ton iPhone, pas sur un serveur. Une passe rapide vient d’abord pour que tu puisses commencer tout de suite, les passes approfondies suivent, et chaque analyse est enregistrée."
+          "a": "Un vrai moteur d’échecs analyse chaque coup sur ton iPhone, pas sur un serveur. Une première analyse rapide te permet de commencer tout de suite, l’analyse approfondie suit, et chaque analyse est enregistrée."
         },
         {
           "q": "Qu’est-ce qui est gratuit, et qu’apporte Plus ?",
@@ -177,7 +177,7 @@
       "more": "D’autres réponses sur la <a href=\"{support}\">page d’assistance</a>, ou écris à <a href=\"mailto:{email}\">{email}</a>."
     },
     "closing": {
-      "heading": "Joue plus fort aux échecs."
+      "heading": "Progresse aux échecs."
     }
   }
 }
