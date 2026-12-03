@@ -6,7 +6,7 @@
   "badge_width": 162,
   "badge_alt": "Descárgalo en el App Store",
   "tagline": "Juega mejor al ajedrez.",
-  "line": "Aprende de tus propias partidas y descubre qué trabajar a continuación.",
+  "line": "Tus partidas tienen mucho que enseñarte. Chesstadum te dice qué.",
   "og_alt": "Chesstadum: Juega mejor al ajedrez.",
   "skip": "Ir al contenido",
   "home_label": "Inicio de Chesstadum",
@@ -89,18 +89,18 @@
           "screen": "04-puzzles",
           "eyebrow": "Problemas",
           "title": "100.000 problemas, sin conexión",
-          "text": "Problemas clasificatorios con tu propia puntuación, Racha, donde un solo fallo la termina, Rush contra el reloj y tres problemas del día. Las posiciones de tus partidas también entran en la mezcla."
+          "text": "Problemas clasificatorios con tu propia puntuación, Racha, donde un solo fallo la termina, Rush contra el reloj y tres problemas del día. Las posiciones de tus propias partidas también se suman."
         },
         {
           "screen": "05-weakness",
           "eyebrow": "Perfil de debilidades",
-          "title": "Descubre qué entrenar ahora",
+          "title": "Ataca tus puntos débiles",
           "text": "Conversión de partidas ganadas, resistencia en posiciones malas, errores graves con poco tiempo, tácticas que se te escaparon, precisión en la apertura y por fase de la partida, medidos en tus partidas recientes y con el número de partidas detrás de cada dato."
         },
         {
           "screen": "06-homescreen",
           "eyebrow": "Widgets",
-          "title": "Resuelve desde tu pantalla de inicio",
+          "title": "Resuelve sin abrir la app",
           "text": "Widgets para la pantalla de inicio y la pantalla bloqueada, incluido un problema del día que resuelves en el propio widget. Un recordatorio por la mañana y tu racha diaria te ayudan a mantener el hábito."
         },
         {
@@ -119,7 +119,7 @@
           "id": "knight",
           "name": "El Caballo",
           "tagline": "Va directo al grano.",
-          "text": "Juguetón y rápido, y la cara de Chesstadum."
+          "text": "Juguetón y rápido: la mascota de Chesstadum."
         },
         {
           "id": "grandmaster",
@@ -131,7 +131,7 @@
           "id": "coach",
           "name": "El Entrenador",
           "tagline": "Ánimos a gritos, ejercicios a toda prisa.",
-          "text": "Pura energía, un cronómetro al cuello y siempre una repetición más."
+          "text": "Pura energía, un cronómetro al cuello y siempre un ejercicio más."
         }
       ]
     },
@@ -159,7 +159,7 @@
         },
         {
           "q": "¿Por qué tarda un poco una revisión?",
-          "a": "Un motor de ajedrez completo revisa cada jugada en tu iPhone en lugar de en un servidor. Primero hace una pasada rápida para que puedas empezar enseguida, luego llegan las pasadas profundas, y cada revisión se guarda."
+          "a": "Un motor de ajedrez completo revisa cada jugada en tu iPhone en lugar de en un servidor. Primero hace un análisis rápido para que puedas empezar enseguida, luego llega el análisis profundo, y cada revisión se guarda."
         },
         {
           "q": "¿Qué es gratis y qué incluye Plus?",
