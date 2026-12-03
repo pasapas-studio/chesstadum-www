@@ -14,7 +14,6 @@
   "language_label": "Idioma",
   "nav": {
     "how": "Cómo funciona",
-    "pricing": "Precios",
     "faq": "Preguntas"
   },
   "updated": "Última actualización:",
@@ -146,41 +145,6 @@
         "Los pagos los gestiona Apple"
       ],
       "link": "Leer la política de privacidad"
-    },
-    "pricing": {
-      "heading": "Precios",
-      "intro": "Empieza gratis. Pásate a Chesstadum Plus cuando quieras todo el entrenamiento.",
-      "free_title": "Gratis",
-      "free_items": [
-        "Importa tus partidas de chess.com y lichess",
-        "Revisiones completas con explicaciones",
-        "Tu perfil de debilidades",
-        "Tres problemas del día y el widget",
-        "Reta a un amigo"
-      ],
-      "plus_title": "Chesstadum Plus",
-      "plus_items": [
-        "La sesión diaria centrada en tus puntos débiles",
-        "Encuentra el punto de inflexión, ¿Puedo capturar? y Remata la partida",
-        "Problemas Clasificatorio, Racha y Rush"
-      ],
-      "plans": [
-        {
-          "name": "Anual",
-          "price": "14,99 US$",
-          "period": "al año",
-          "note": "Empieza con 7 días de prueba gratis. Cancela cuando quieras en Ajustes.",
-          "tag": "7 días de prueba gratis",
-          "featured": true
-        },
-        {
-          "name": "De por vida",
-          "price": "39,99 US$",
-          "period": "una vez",
-          "note": "Un único pago, sin suscripción."
-        }
-      ],
-      "fine_print": "Precios en dólares estadounidenses; el App Store muestra el precio de tu país. La prueba se convierte en la suscripción anual salvo que la canceles al menos 24 horas antes de que termine. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual; puedes gestionarla o cancelarla en los ajustes de tu cuenta del App Store. Consulta las <a href=\"{terms}\">Condiciones de uso</a>."
     },
     "faq": {
       "heading": "Preguntas",

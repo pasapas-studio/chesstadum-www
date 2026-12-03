@@ -14,7 +14,6 @@
   "language_label": "Langue",
   "nav": {
     "how": "Comment ça marche",
-    "pricing": "Tarifs",
     "faq": "FAQ"
   },
   "updated": "Dernière mise à jour :",
@@ -146,41 +145,6 @@
         "Paiements gérés par Apple"
       ],
       "link": "Lire la politique de confidentialité"
-    },
-    "pricing": {
-      "heading": "Tarifs",
-      "intro": "Commence gratuitement. Passe à Chesstadum Plus quand tu veux tout l’entraînement.",
-      "free_title": "Gratuit",
-      "free_items": [
-        "Import de tes parties chess.com et lichess",
-        "Analyses complètes avec explications",
-        "Ton profil de faiblesses",
-        "Trois puzzles du jour et le widget",
-        "Défie un ami"
-      ],
-      "plus_title": "Chesstadum Plus",
-      "plus_items": [
-        "La séance quotidienne ciblée sur tes points faibles",
-        "Trouve le tournant, Je peux prendre ? et Conclus la partie",
-        "Les puzzles Classé, Série et Rush"
-      ],
-      "plans": [
-        {
-          "name": "Annuel",
-          "price": "14,99 $ US",
-          "period": "par an",
-          "note": "Commence par 7 jours d’essai gratuit. Résiliable à tout moment dans Réglages.",
-          "tag": "7 jours d’essai gratuit",
-          "featured": true
-        },
-        {
-          "name": "À vie",
-          "price": "39,99 $ US",
-          "period": "une fois",
-          "note": "Un seul achat, sans abonnement."
-        }
-      ],
-      "fine_print": "Prix indiqués en dollars américains ; l’App Store affiche le prix de ton pays. L’essai se transforme en abonnement annuel, sauf si tu le résilies au moins 24 heures avant sa fin. L’abonnement se renouvelle automatiquement, sauf si tu le résilies au moins 24 heures avant la fin de la période en cours ; tu peux le gérer ou le résilier dans les réglages de ton compte App Store. Voir les <a href=\"{terms}\">Conditions d’utilisation</a>."
     },
     "faq": {
       "heading": "Questions",
