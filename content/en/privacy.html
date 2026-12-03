@@ -11,7 +11,7 @@
     <li>The app has no ads, no analytics, no crash reporting and no tracking.</li>
 <!--endif-->
 <!--if:firebase-->
-    <li>No ads and no tracking. Crash reports help us fix bugs, and you can turn them off. Anonymous usage statistics are sent only if you allow them.</li>
+    <li>No ads and no tracking. Crash reports help us fix bugs, and you can turn them off. Anonymous usage statistics help us improve the app: in the EU, the EEA, the UK and Switzerland they’re sent only if you allow them, and elsewhere you can turn them off.</li>
 <!--endif-->
   </ul>
 </div>
@@ -53,12 +53,17 @@
 <p>Chesstadum doesn’t currently include any crash reporting or usage statistics tools. If we add them in a future version, we’ll update this policy, and the App Store privacy details, before that version is released.</p>
 <!--endif-->
 <!--if:firebase-->
-<p>Chesstadum uses two Google services, both part of Firebase. The widgets and the share extension don’t include them.</p>
+<p>To make Chesstadum better, the app sends two kinds of anonymous information: crash reports, which help us find and fix bugs, and usage statistics, which show us which parts of the app people use so we can improve them. The widgets and the share extension send neither.</p>
 <ul>
-  <li><strong>Firebase Crashlytics</strong> is on by default. When the app stops unexpectedly, it sends a crash report: the stack trace, the device model, the system and app versions, a random installation identifier, which screen was open and whether the chess engine was working. We use crash reports only to find and fix bugs. You can turn them off in the app, in Profile, Privacy, Send crash reports.</li>
-  <li><strong>Google Analytics for Firebase</strong> is off unless you allow it, on the screen at the end of onboarding or later in Profile, Privacy, Share usage statistics. When it’s on, the app sends anonymous usage statistics: when you finish onboarding, import games (only how many), open a review, start or finish a daily session or a training mode, solve a puzzle, reach a streak milestone, see the Plus offer, start or complete a purchase (only which plan, not the price), answer the widget’s puzzle or open a reminder. Google Analytics adds the device model, the system and app versions, app sessions, a random app instance identifier and an approximate location, such as the country, that Google derives from your IP address. We use these statistics only to understand how the app is used and to improve it. If you turn them off, sending stops and the identifier and statistics stored on your device are reset.</li>
+  <li><strong>Crash reports</strong> are on by default. When the app stops unexpectedly, it sends the stack trace, the device model, the system and app versions, a random installation identifier, which screen was open and whether the chess engine was working. You can turn them off in the app, in Profile, Privacy, Send crash reports.</li>
+  <li><strong>Usage statistics</strong> are on by default, except in the European Union, the European Economic Area, the United Kingdom and Switzerland. There, they stay off unless you allow them: the app asks you during setup. We go by your App Store country, or your device’s region when that isn’t available, and if neither is known we treat you as being in one of those regions. Wherever you are, you can turn them on or off at any time in Profile, Privacy, Share usage statistics. When they’re on, the app notes moments like finishing setup, importing games (only how many), opening a review, starting or finishing a daily session or a training mode, solving a puzzle, reaching a streak milestone, seeing the Plus offer, starting or completing a purchase (only which plan, not the price), answering the widget’s puzzle or opening a reminder. The analytics service adds the device model, the system and app versions, app sessions, a random app instance identifier and an approximate location, such as the country, derived from your IP address. If you turn them off, sending stops and the identifier and statistics stored on your device are reset.</li>
 </ul>
-<p>Neither service receives your games, your moves, your chess usernames, your name or your email address, and neither is given a user identifier. Neither is used for advertising or to track you across other companies’ apps and websites: the advertising identifier (IDFA) isn’t collected, and advertising consent signals are always set to “denied”. Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>; see <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>. Crash reports are kept for 90 days and usage statistics for 2 months.</p>
+<p>Neither includes your games, your moves, your chess usernames, your name or your email address, or a user identifier. There are no ads and no tracking across other companies’ apps and websites: the advertising identifier (IDFA) isn’t collected, and advertising consent signals are always set to “denied”. Crash reports are kept for 90 days and usage statistics for 2 months.</p>
+<h3>Service providers</h3>
+<ul>
+  <li><strong>Google Firebase</strong> (Firebase Crashlytics and Google Analytics for Firebase), for crash reports and usage statistics. Google processes this data on our behalf under the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing terms</a>; see <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a>.</li>
+  <li><strong>RevenueCat</strong>, for purchases, as described in section 4.</li>
+</ul>
 <p>On the App Store, this is declared as “Data Not Linked to You”: Diagnostics, Identifiers, Usage Data and Location, alongside Purchases.</p>
 <!--endif-->
 
@@ -81,7 +86,7 @@
 <ul>
   <li><strong>Performance of a contract</strong> to check your purchases and unlock Chesstadum Plus, through RevenueCat, which acts as our processor.</li>
   <li><strong>Legitimate interests</strong> to answer your emails, to keep this website secure and to find and fix crashes through Firebase Crashlytics. You can object to crash reports at any time by turning them off in the app.</li>
-  <li><strong>Consent</strong> for usage statistics through Google Analytics for Firebase. You can withdraw it at any time in the app, without affecting what was sent before.</li>
+  <li><strong>Consent</strong> for usage statistics through Google Analytics for Firebase, which is why the app asks before sending them in the EU, the EEA, the UK and Switzerland. You can withdraw it at any time in the app, without affecting what was sent before.</li>
 </ul>
 <p>RevenueCat and Google, which act as our processors, and GitHub are based in the United States. Transfers of personal data to them rely on the EU-U.S. Data Privacy Framework or the European Commission’s standard contractual clauses.</p>
 <!--endif-->
@@ -92,7 +97,7 @@
 <h2>12. Your rights</h2>
 <p>Depending on where you live, you may have the right to access, correct, delete or export your personal data, to object to or restrict its use, and to withdraw consent. Because Chesstadum keeps your data on your device, you can see and delete almost all of it yourself. For anything else, such as the anonymous purchase record held by RevenueCat, email <a href="mailto:{email}">{email}</a>. We may need your help to find a record, for example with the order details from your Apple receipt, because we don’t know who our users are. You also have the right to complain to your data protection authority, such as the CNIL in France.</p>
 <h3>California residents (CCPA/CPRA)</h3>
-<!--if:!firebase--><p>In the last 12 months, the only category of personal information collected through the app was commercial information (purchase history), through RevenueCat, for the business purpose of providing the purchases you made.<!--endif--><!--if:firebase--><p>Through the app, we collect commercial information (purchase history), through RevenueCat, to provide the purchases you make; device identifiers and diagnostic information (crash reports), through Firebase Crashlytics, to fix bugs; and, only if you allow it, app usage information, a device identifier and approximate location, through Google Analytics for Firebase, to improve the app.<!--endif--> We don’t sell or share personal information, as those terms are defined in California law, and we don’t use or disclose sensitive personal information. You have the right to know what we collect, to ask us to delete or correct it, and not to be discriminated against for exercising these rights. Email us to make a request.</p>
+<!--if:!firebase--><p>In the last 12 months, the only category of personal information collected through the app was commercial information (purchase history), through RevenueCat, for the business purpose of providing the purchases you made.<!--endif--><!--if:firebase--><p>Through the app, we collect commercial information (purchase history), through RevenueCat, to provide the purchases you make; device identifiers and diagnostic information (crash reports), through Firebase Crashlytics, to fix bugs; and app usage information, a device identifier and approximate location, through Google Analytics for Firebase, to improve the app, which you can turn off in the app.<!--endif--> We don’t sell or share personal information, as those terms are defined in California law, and we don’t use or disclose sensitive personal information. You have the right to know what we collect, to ask us to delete or correct it, and not to be discriminated against for exercising these rights. Email us to make a request.</p>
 
 <h2>13. Deleting your data</h2>
 <ul>
