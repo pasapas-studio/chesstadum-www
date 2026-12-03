@@ -1,0 +1,219 @@
+{
+  "language_name": "Español",
+  "html_lang": "es",
+  "og_locale": "es_ES",
+  "badge_locale": "es-es",
+  "badge_width": 162,
+  "badge_alt": "Descárgalo en el App Store",
+  "tagline": "Juega mejor al ajedrez.",
+  "line": "Aprende de tus propias partidas y descubre qué trabajar a continuación.",
+  "og_alt": "Chesstadum: Juega mejor al ajedrez.",
+  "skip": "Ir al contenido",
+  "home_label": "Inicio de Chesstadum",
+  "nav_label": "Principal",
+  "language_label": "Idioma",
+  "nav": {
+    "how": "Cómo funciona",
+    "pricing": "Precios",
+    "faq": "Preguntas"
+  },
+  "updated": "Última actualización:",
+  "english_prevails": "Esta traducción se ofrece a título informativo. Si difiere de la <a href=\"{url}\">versión en inglés</a>, prevalece la versión en inglés.",
+  "footer": {
+    "label": "Pie de página",
+    "tagline": "Juega mejor al ajedrez.",
+    "privacy": "Política de privacidad",
+    "terms": "Condiciones de uso",
+    "support": "Soporte",
+    "acknowledgements": "Agradecimientos",
+    "legal": "Chesstadum no está afiliada a chess.com ni a lichess. Apple, el logotipo de Apple, iPhone y App Store son marcas comerciales de Apple Inc., registradas en EE. UU. y en otros países."
+  },
+  "not_found": {
+    "title": "Página no encontrada",
+    "heading": "Esta casilla está vacía.",
+    "text": "La página que buscas no existe o se ha movido.",
+    "home": "Volver a Chesstadum"
+  },
+  "home": {
+    "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu iPhone, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.",
+    "hero": {
+      "sub": "Cada partida que juegas en chess.com o lichess, revisada en tu iPhone y convertida en una sesión diaria centrada en tus puntos débiles. Privado, sin conexión y sin cuenta.",
+      "note": "Descarga gratuita. Para iPhone con iOS 26 o posterior."
+    },
+    "screens": {
+      "01-today": "La pantalla Hoy: una sesión diaria creada con tus partidas, con tu racha y tu puntuación de problemas.",
+      "02-review": "La revisión de una partida, con la clasificación de las jugadas, la barra de evaluación y la explicación de la mejor jugada.",
+      "03-finish": "Remata la partida: repetir contra el motor una posición ganadora de tu propia partida.",
+      "04-puzzles": "La pantalla de problemas: Clasificatorio, Racha, Rush y los problemas del día.",
+      "05-weakness": "El perfil de debilidades, medido en tus partidas recientes.",
+      "06-homescreen": "El widget del problema del día en la pantalla de inicio del iPhone.",
+      "07-challenge": "Reta a un amigo: un momento de tu partida convertido en una imagen de problema para compartir."
+    },
+    "how": {
+      "heading": "Cómo funciona",
+      "intro": "Tres pasos, y el entrenamiento trata de tu ajedrez, no del de otros.",
+      "steps": [
+        {
+          "title": "Añade tu usuario",
+          "text": "Escribe tu usuario de chess.com o lichess. Chesstadum descarga tus partidas públicas recientes directamente del sitio y se mantiene al día mientras juegas. Sin cuenta ni contraseña."
+        },
+        {
+          "title": "Cada partida, revisada en tu iPhone",
+          "text": "Un motor de ajedrez en tu dispositivo clasifica cada jugada, de brillante a error grave, y te explica lo que se te escapó. No se sube nada."
+        },
+        {
+          "title": "Entrena con tus propios errores",
+          "text": "Tus fallos vuelven como problemas y ejercicios, en una sesión diaria de tres a cinco elementos centrada en tu punto más débil."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Creado con tus partidas",
+      "items": [
+        {
+          "screen": "02-review",
+          "eyebrow": "Revisión de partidas",
+          "title": "Descubre por qué fue brillante",
+          "text": "Cada jugada clasificada, de brillante y muy buena a imprecisión y error grave, con la barra de evaluación y el gráfico que ya conoces. Explicaciones claras muestran la jugada que hiciste, la respuesta que la refuta y la mejor línea.",
+          "points": [
+            "La precisión de ambos jugadores",
+            "Los puntos de inflexión de cada partida"
+          ]
+        },
+        {
+          "screen": "03-finish",
+          "eyebrow": "Entrenamiento",
+          "title": "Ejercicios con tus propias posiciones",
+          "text": "Encuentra el punto de inflexión, ¿Puedo capturar? y Remata la partida convierten tus partidas reales en ejercicios. Cada ejercicio te dice de dónde sale, por ejemplo «de tu partida contra Alex, 12 mar»."
+        },
+        {
+          "screen": "04-puzzles",
+          "eyebrow": "Problemas",
+          "title": "100.000 problemas, sin conexión",
+          "text": "Problemas clasificatorios con tu propia puntuación, Racha, donde un solo fallo la termina, Rush contra el reloj y tres problemas del día. Las posiciones de tus partidas también entran en la mezcla."
+        },
+        {
+          "screen": "05-weakness",
+          "eyebrow": "Perfil de debilidades",
+          "title": "Descubre qué entrenar ahora",
+          "text": "Conversión de partidas ganadas, resistencia en posiciones malas, errores graves con poco tiempo, tácticas que se te escaparon, precisión en la apertura y por fase de la partida, medidos en tus partidas recientes y con el número de partidas detrás de cada dato."
+        },
+        {
+          "screen": "06-homescreen",
+          "eyebrow": "Widgets",
+          "title": "Resuelve desde tu pantalla de inicio",
+          "text": "Widgets para la pantalla de inicio y la pantalla bloqueada, incluido un problema del día que resuelves en el propio widget. Un recordatorio por la mañana y tu racha diaria te ayudan a mantener el hábito."
+        },
+        {
+          "screen": "07-challenge",
+          "eyebrow": "Compartir",
+          "title": "Reta a un amigo",
+          "text": "Convierte un gran momento de tus partidas en una imagen de problema para compartir. Y comparte un enlace de partida o un PGN desde cualquier app para revisarlo en Chesstadum."
+        }
+      ]
+    },
+    "mentors": {
+      "heading": "Conoce a tus mentores",
+      "intro": "Elige quién te anima y te explica tus errores. Cada uno tiene su propia voz.",
+      "items": [
+        {
+          "id": "knight",
+          "name": "El Caballo",
+          "tagline": "Va directo al grano.",
+          "text": "Juguetón y rápido, y la cara de Chesstadum."
+        },
+        {
+          "id": "grandmaster",
+          "name": "El Gran Maestro",
+          "tagline": "Tranquilo, sabio y de vuelta de todo.",
+          "text": "Consejos sin prisa de alguien que ha jugado cada apertura dos veces."
+        },
+        {
+          "id": "coach",
+          "name": "El Entrenador",
+          "tagline": "Ánimos a gritos, ejercicios a toda prisa.",
+          "text": "Pura energía, un cronómetro al cuello y siempre una repetición más."
+        }
+      ]
+    },
+    "privacy": {
+      "heading": "Todo se queda en tu teléfono",
+      "text": "Tus partidas llegan directamente de chess.com y lichess y se analizan en tu iPhone. No hay cuenta de Chesstadum, ni anuncios, ni rastreo, y tus partidas nunca pasan por nuestros servidores, porque no tenemos.",
+      "points": [
+        "Sin cuenta ni registro",
+        "El análisis se hace en tu dispositivo, incluso sin conexión",
+        "Sin anuncios, sin rastreo, sin analíticas",
+        "Los pagos los gestiona Apple"
+      ],
+      "link": "Leer la política de privacidad"
+    },
+    "pricing": {
+      "heading": "Precios",
+      "intro": "Empieza gratis. Pásate a Chesstadum Plus cuando quieras todo el entrenamiento.",
+      "free_title": "Gratis",
+      "free_items": [
+        "Importa tus partidas de chess.com y lichess",
+        "Revisiones completas con explicaciones",
+        "Tu perfil de debilidades",
+        "Tres problemas del día y el widget",
+        "Reta a un amigo"
+      ],
+      "plus_title": "Chesstadum Plus",
+      "plus_items": [
+        "La sesión diaria centrada en tus puntos débiles",
+        "Encuentra el punto de inflexión, ¿Puedo capturar? y Remata la partida",
+        "Problemas Clasificatorio, Racha y Rush"
+      ],
+      "plans": [
+        {
+          "name": "Anual",
+          "price": "14,99 US$",
+          "period": "al año",
+          "note": "Empieza con 7 días de prueba gratis. Cancela cuando quieras en Ajustes.",
+          "tag": "7 días de prueba gratis",
+          "featured": true
+        },
+        {
+          "name": "De por vida",
+          "price": "39,99 US$",
+          "period": "una vez",
+          "note": "Un único pago, sin suscripción."
+        }
+      ],
+      "fine_print": "Precios en dólares estadounidenses; el App Store muestra el precio de tu país. La prueba se convierte en la suscripción anual salvo que la canceles al menos 24 horas antes de que termine. La suscripción se renueva automáticamente salvo que la canceles al menos 24 horas antes de que termine el periodo actual; puedes gestionarla o cancelarla en los ajustes de tu cuenta del App Store. Consulta las <a href=\"{terms}\">Condiciones de uso</a>."
+    },
+    "faq": {
+      "heading": "Preguntas",
+      "items": [
+        {
+          "q": "¿Necesito una cuenta de chess.com o lichess?",
+          "a": "Necesitas un usuario en al menos una de las dos, porque Chesstadum te entrena con las partidas que juegas allí. Nunca inicias sesión: Chesstadum solo lee tus partidas públicas."
+        },
+        {
+          "q": "¿Funciona sin conexión?",
+          "a": "Sí. Las revisiones, los problemas y el entrenamiento se hacen en tu iPhone. Solo necesitas conexión para descargar partidas nuevas."
+        },
+        {
+          "q": "¿Por qué tarda un poco una revisión?",
+          "a": "Un motor de ajedrez completo revisa cada jugada en tu iPhone en lugar de en un servidor. Primero hace una pasada rápida para que puedas empezar enseguida, luego llegan las pasadas profundas, y cada revisión se guarda."
+        },
+        {
+          "q": "¿Qué es gratis y qué incluye Plus?",
+          "a": "Importar y revisar tus partidas, tu perfil de debilidades, los tres problemas del día y Reta a un amigo son gratis. Plus añade la sesión diaria, los modos de ejercicio y los problemas Clasificatorio, Racha y Rush."
+        },
+        {
+          "q": "¿En qué dispositivos funciona?",
+          "a": "Chesstadum está hecho para iPhone y necesita iOS 26 o posterior."
+        },
+        {
+          "q": "¿Chesstadum forma parte de chess.com o lichess?",
+          "a": "No. Chesstadum es independiente y no está afiliada a chess.com ni a lichess."
+        }
+      ],
+      "more": "Más respuestas en la <a href=\"{support}\">página de soporte</a>, o escribe a <a href=\"mailto:{email}\">{email}</a>."
+    },
+    "closing": {
+      "heading": "Juega mejor al ajedrez."
+    }
+  }
+}

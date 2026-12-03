@@ -1,0 +1,219 @@
+{
+  "language_name": "Français",
+  "html_lang": "fr",
+  "og_locale": "fr_FR",
+  "badge_locale": "fr-fr",
+  "badge_width": 171,
+  "badge_alt": "Télécharger dans l’App Store",
+  "tagline": "Joue plus fort aux échecs.",
+  "line": "Apprends de tes propres parties et sache quoi travailler ensuite.",
+  "og_alt": "Chesstadum : Joue plus fort aux échecs.",
+  "skip": "Aller au contenu",
+  "home_label": "Accueil Chesstadum",
+  "nav_label": "Principal",
+  "language_label": "Langue",
+  "nav": {
+    "how": "Comment ça marche",
+    "pricing": "Tarifs",
+    "faq": "FAQ"
+  },
+  "updated": "Dernière mise à jour :",
+  "english_prevails": "Cette traduction est fournie à titre informatif. En cas de différence avec la <a href=\"{url}\">version anglaise</a>, c’est la version anglaise qui prévaut.",
+  "footer": {
+    "label": "Pied de page",
+    "tagline": "Joue plus fort aux échecs.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d’utilisation",
+    "support": "Assistance",
+    "acknowledgements": "Remerciements",
+    "legal": "Chesstadum n’est affilié ni à chess.com ni à lichess. Apple, le logo Apple, iPhone et App Store sont des marques d’Apple Inc., déposées aux États-Unis et dans d’autres pays."
+  },
+  "not_found": {
+    "title": "Page introuvable",
+    "heading": "Cette case est vide.",
+    "text": "La page que tu cherches n’existe pas ou a été déplacée.",
+    "home": "Retour à Chesstadum"
+  },
+  "home": {
+    "description": "Chesstadum transforme tes parties chess.com et lichess en entraînement : chaque partie analysée sur ton iPhone, des puzzles et des exercices tirés de tes erreurs, et une séance quotidienne ciblée sur tes points faibles. Sans compte.",
+    "hero": {
+      "sub": "Chaque partie que tu joues sur chess.com ou lichess, analysée sur ton iPhone et transformée en séance quotidienne ciblée sur tes points faibles. Privé, hors ligne, sans compte.",
+      "note": "Téléchargement gratuit. Pour iPhone, iOS 26 ou version ultérieure."
+    },
+    "screens": {
+      "01-today": "L’écran Aujourd’hui : une séance quotidienne tirée de tes parties, avec ta série et ton classement puzzles.",
+      "02-review": "L’analyse d’une partie, avec la classification des coups, la barre d’évaluation et l’explication du meilleur coup.",
+      "03-finish": "Conclus la partie : rejouer contre le moteur une position gagnante tirée de ta partie.",
+      "04-puzzles": "L’écran des puzzles : Classé, Série, Rush et les puzzles du jour.",
+      "05-weakness": "Le profil de faiblesses, mesuré sur tes parties récentes.",
+      "06-homescreen": "Le widget du puzzle du jour sur l’écran d’accueil de l’iPhone.",
+      "07-challenge": "Défie un ami : un moment de ta partie transformé en image de puzzle à partager."
+    },
+    "how": {
+      "heading": "Comment ça marche",
+      "intro": "Trois étapes, et l’entraînement porte sur tes parties, pas sur celles des autres.",
+      "steps": [
+        {
+          "title": "Ajoute ton pseudo",
+          "text": "Saisis ton pseudo chess.com ou lichess. Chesstadum récupère tes parties publiques récentes directement sur le site, puis suit les nouvelles. Sans compte ni mot de passe."
+        },
+        {
+          "title": "Chaque partie analysée sur ton iPhone",
+          "text": "Un moteur d’échecs sur ton appareil classe chaque coup, du coup brillant à la gaffe, et t’explique ce que tu as manqué. Rien n’est envoyé."
+        },
+        {
+          "title": "Entraîne-toi sur tes erreurs",
+          "text": "Tes erreurs reviennent sous forme de puzzles et d’exercices, dans une séance quotidienne de trois à cinq éléments ciblée sur ton point faible."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Tiré de tes parties",
+      "items": [
+        {
+          "screen": "02-review",
+          "eyebrow": "Analyse de partie",
+          "title": "Comprends pourquoi c’est brillant",
+          "text": "Chaque coup classé, du coup brillant à la gaffe, avec la barre d’évaluation et le graphique que tu connais. Des explications claires montrent le coup joué, la réponse qui le réfute et la meilleure suite.",
+          "points": [
+            "La précision des deux joueurs",
+            "Les tournants de chaque partie"
+          ]
+        },
+        {
+          "screen": "03-finish",
+          "eyebrow": "Entraînement",
+          "title": "Des exercices tirés de tes positions",
+          "text": "Trouve le tournant, Je peux prendre ? et Conclus la partie transforment tes vraies parties en exercices. Chaque exercice indique d’où il vient, par exemple « de ta partie contre Alex, 12 mars »."
+        },
+        {
+          "screen": "04-puzzles",
+          "eyebrow": "Puzzles",
+          "title": "100 000 puzzles, hors ligne",
+          "text": "Des puzzles classés avec ton propre classement, Série, où une seule erreur t’arrête, Rush contre la montre, et trois puzzles du jour. Les positions de tes parties s’ajoutent au mélange."
+        },
+        {
+          "screen": "05-weakness",
+          "eyebrow": "Profil de faiblesses",
+          "title": "Sache quoi travailler ensuite",
+          "text": "Conversion des positions gagnantes, combativité dans les positions perdues, gaffes en manque de temps, tactiques manquées, précision dans l’ouverture et par phase de jeu, mesurées sur tes parties récentes, avec le nombre de parties derrière chaque chiffre."
+        },
+        {
+          "screen": "06-homescreen",
+          "eyebrow": "Widgets",
+          "title": "Résous depuis ton écran d’accueil",
+          "text": "Des widgets pour l’écran d’accueil et l’écran verrouillé, dont un puzzle du jour que tu résous directement dans le widget. Un rappel le matin et ta série t’aident à garder le rythme."
+        },
+        {
+          "screen": "07-challenge",
+          "eyebrow": "Partage",
+          "title": "Défie un ami",
+          "text": "Transforme un beau moment de tes parties en image de puzzle à partager. Et partage un lien de partie ou un PGN depuis n’importe quelle app pour l’analyser dans Chesstadum."
+        }
+      ]
+    },
+    "mentors": {
+      "heading": "Rencontre tes mentors",
+      "intro": "Choisis qui t’encourage et t’explique tes erreurs. Chacun a sa façon de parler.",
+      "items": [
+        {
+          "id": "knight",
+          "name": "Le Cavalier",
+          "tagline": "Va droit au but.",
+          "text": "Joueur et rapide, c’est le visage de Chesstadum."
+        },
+        {
+          "id": "grandmaster",
+          "name": "Le Grand Maître",
+          "tagline": "Calme, sage, et il en a vu d’autres.",
+          "text": "Des conseils posés, de la part de quelqu’un qui a joué chaque ouverture deux fois."
+        },
+        {
+          "id": "coach",
+          "name": "Le Coach",
+          "tagline": "Gros encouragements, exercices express.",
+          "text": "Plein d’énergie, un chrono autour du cou, et toujours une répétition de plus."
+        }
+      ]
+    },
+    "privacy": {
+      "heading": "Tout reste sur ton téléphone",
+      "text": "Tes parties sont téléchargées directement depuis chess.com et lichess et analysées sur ton iPhone. Pas de compte Chesstadum, pas de publicité, pas de pistage, et tes parties ne passent jamais par nos serveurs : nous n’en avons pas.",
+      "points": [
+        "Ni compte ni inscription",
+        "L’analyse tourne sur ton appareil, même hors ligne",
+        "Ni publicité, ni pistage, ni statistiques d’usage",
+        "Paiements gérés par Apple"
+      ],
+      "link": "Lire la politique de confidentialité"
+    },
+    "pricing": {
+      "heading": "Tarifs",
+      "intro": "Commence gratuitement. Passe à Chesstadum Plus quand tu veux tout l’entraînement.",
+      "free_title": "Gratuit",
+      "free_items": [
+        "Import de tes parties chess.com et lichess",
+        "Analyses complètes avec explications",
+        "Ton profil de faiblesses",
+        "Trois puzzles du jour et le widget",
+        "Défie un ami"
+      ],
+      "plus_title": "Chesstadum Plus",
+      "plus_items": [
+        "La séance quotidienne ciblée sur tes points faibles",
+        "Trouve le tournant, Je peux prendre ? et Conclus la partie",
+        "Les puzzles Classé, Série et Rush"
+      ],
+      "plans": [
+        {
+          "name": "Annuel",
+          "price": "14,99 $ US",
+          "period": "par an",
+          "note": "Commence par 7 jours d’essai gratuit. Résiliable à tout moment dans Réglages.",
+          "tag": "7 jours d’essai gratuit",
+          "featured": true
+        },
+        {
+          "name": "À vie",
+          "price": "39,99 $ US",
+          "period": "une fois",
+          "note": "Un seul achat, sans abonnement."
+        }
+      ],
+      "fine_print": "Prix indiqués en dollars américains ; l’App Store affiche le prix de ton pays. L’essai se transforme en abonnement annuel, sauf si tu le résilies au moins 24 heures avant sa fin. L’abonnement se renouvelle automatiquement, sauf si tu le résilies au moins 24 heures avant la fin de la période en cours ; tu peux le gérer ou le résilier dans les réglages de ton compte App Store. Voir les <a href=\"{terms}\">Conditions d’utilisation</a>."
+    },
+    "faq": {
+      "heading": "Questions",
+      "items": [
+        {
+          "q": "Ai-je besoin d’un compte chess.com ou lichess ?",
+          "a": "Il te faut un pseudo sur au moins l’un des deux, car Chesstadum t’entraîne sur les parties que tu y joues. Tu ne te connectes jamais : Chesstadum lit seulement tes parties publiques."
+        },
+        {
+          "q": "Est-ce que ça marche hors ligne ?",
+          "a": "Oui. Les analyses, les puzzles et l’entraînement tournent sur ton iPhone. Il te faut une connexion seulement pour récupérer de nouvelles parties."
+        },
+        {
+          "q": "Pourquoi une analyse prend-elle un peu de temps ?",
+          "a": "Un vrai moteur d’échecs analyse chaque coup sur ton iPhone, pas sur un serveur. Une passe rapide vient d’abord pour que tu puisses commencer tout de suite, les passes approfondies suivent, et chaque analyse est enregistrée."
+        },
+        {
+          "q": "Qu’est-ce qui est gratuit, et qu’apporte Plus ?",
+          "a": "L’import et l’analyse de tes parties, ton profil de faiblesses, les trois puzzles du jour et Défie un ami sont gratuits. Plus ajoute la séance quotidienne, les modes d’exercice, et les puzzles Classé, Série et Rush."
+        },
+        {
+          "q": "Sur quels appareils ça marche ?",
+          "a": "Chesstadum est conçu pour iPhone et nécessite iOS 26 ou version ultérieure."
+        },
+        {
+          "q": "Chesstadum fait-il partie de chess.com ou de lichess ?",
+          "a": "Non. Chesstadum est indépendant et n’est affilié ni à chess.com ni à lichess."
+        }
+      ],
+      "more": "D’autres réponses sur la <a href=\"{support}\">page d’assistance</a>, ou écris à <a href=\"mailto:{email}\">{email}</a>."
+    },
+    "closing": {
+      "heading": "Joue plus fort aux échecs."
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "language_name": "English",
+  "html_lang": "en",
+  "og_locale": "en_US",
+  "badge_locale": "en-us",
+  "badge_width": 162,
+  "badge_alt": "Download on the App Store",
+  "tagline": "Play stronger chess.",
+  "line": "Learn from your own games and know what to work on next.",
+  "og_alt": "Chesstadum: Play stronger chess.",
+  "skip": "Skip to content",
+  "home_label": "Chesstadum home",
+  "nav_label": "Main",
+  "language_label": "Language",
+  "nav": {
+    "how": "How it works",
+    "pricing": "Pricing",
+    "faq": "FAQ"
+  },
+  "updated": "Last updated:",
+  "english_prevails": "This is a translation provided for convenience. If it differs from the <a href=\"{url}\">English version</a>, the English version prevails.",
+  "footer": {
+    "label": "Footer",
+    "tagline": "Play stronger chess.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "support": "Support",
+    "acknowledgements": "Acknowledgements",
+    "legal": "Chesstadum is not affiliated with chess.com or lichess. Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc., registered in the U.S. and other countries."
+  },
+  "not_found": {
+    "title": "Page not found",
+    "heading": "This square is empty.",
+    "text": "The page you were looking for doesn't exist or has moved.",
+    "home": "Back to Chesstadum"
+  },
+  "home": {
+    "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your iPhone, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.",
+    "hero": {
+      "sub": "Every game you play on chess.com or lichess, reviewed on your iPhone and turned into a daily session aimed at your weak spots. Private, offline, no account.",
+      "note": "Free to download. For iPhone, iOS 26 or later."
+    },
+    "screens": {
+      "01-today": "The Today screen: a daily session built from your own games, with a streak and a puzzle rating.",
+      "02-review": "A game review with move classifications, the eval bar and an explanation of the best move.",
+      "03-finish": "Finish the Win: replaying a winning position from your own game against the engine.",
+      "04-puzzles": "The puzzles screen with Rated, Streak, Rush and the daily puzzles.",
+      "05-weakness": "The weakness profile, measured over your recent games.",
+      "06-homescreen": "The daily puzzle widget on the iPhone Home Screen.",
+      "07-challenge": "Challenge a Friend: a moment from your game turned into a shareable puzzle image."
+    },
+    "how": {
+      "heading": "How it works",
+      "intro": "Three steps, and the training is about your chess, not someone else's.",
+      "steps": [
+        {
+          "title": "Add your username",
+          "text": "Type your chess.com or lichess username. Chesstadum fetches your recent public games straight from the site and keeps up as you play. No account, no password."
+        },
+        {
+          "title": "Every game, reviewed on your iPhone",
+          "text": "A chess engine on your device classifies every move, from Brilliant to Blunder, and explains what you missed. Nothing is uploaded."
+        },
+        {
+          "title": "Train on your own mistakes",
+          "text": "Your misses come back as puzzles and drills, in a daily session of three to five items aimed at your weakest area."
+        }
+      ]
+    },
+    "features": {
+      "heading": "Built from your games",
+      "items": [
+        {
+          "screen": "02-review",
+          "eyebrow": "Game Review",
+          "title": "See why it was brilliant",
+          "text": "Every move classified, from Brilliant and Great to Mistake and Blunder, with the eval bar and graph you know. Plain-language explanations show the move you played, the reply that refutes it and the better line.",
+          "points": [
+            "Accuracy for both players",
+            "The turning points of every game"
+          ]
+        },
+        {
+          "screen": "03-finish",
+          "eyebrow": "Training",
+          "title": "Drills from your own positions",
+          "text": "Guess the Turning Point, Can I Take It? and Finish the Win turn your real games into exercises. Every exercise tells you where it came from, like “from your game vs Alex, Mar 12”."
+        },
+        {
+          "screen": "04-puzzles",
+          "eyebrow": "Puzzles",
+          "title": "100,000 puzzles, all offline",
+          "text": "Rated puzzles with your own puzzle rating, Streak, where one mistake ends it, Rush against the clock, and three daily puzzles. Positions from your own games join the mix."
+        },
+        {
+          "screen": "05-weakness",
+          "eyebrow": "Weakness profile",
+          "title": "Know what to work on next",
+          "text": "Converting wins, saving bad positions, blunders under time pressure, missed tactics, opening accuracy and accuracy by phase, measured over your recent games, with the sample sizes behind each number."
+        },
+        {
+          "screen": "06-homescreen",
+          "eyebrow": "Widgets",
+          "title": "Solve from your Home Screen",
+          "text": "Home Screen and Lock Screen widgets, including a daily puzzle you answer right in the widget. A morning reminder and a day streak keep the habit going."
+        },
+        {
+          "screen": "07-challenge",
+          "eyebrow": "Share",
+          "title": "Challenge a friend",
+          "text": "Turn a great moment from your games into a puzzle image to share. And share a game link or PGN from any app to review it in Chesstadum."
+        }
+      ]
+    },
+    "mentors": {
+      "heading": "Meet your mentors",
+      "intro": "Pick who cheers you on and explains your mistakes. Each one has their own voice.",
+      "items": [
+        {
+          "id": "knight",
+          "name": "The Knight",
+          "tagline": "Jumps straight to the point.",
+          "text": "Playful and quick, and the face of Chesstadum."
+        },
+        {
+          "id": "grandmaster",
+          "name": "The Grandmaster",
+          "tagline": "Calm, wise, and has seen it all.",
+          "text": "Unhurried advice from someone who has played every opening twice."
+        },
+        {
+          "id": "coach",
+          "name": "The Coach",
+          "tagline": "Loud cheers, fast drills.",
+          "text": "All energy, a stopwatch round the neck, and always one more rep."
+        }
+      ]
+    },
+    "privacy": {
+      "heading": "Everything stays on your phone",
+      "text": "Your games come straight from chess.com and lichess and are analyzed on your iPhone. There's no Chesstadum account, no ads and no tracking, and your games never go to our servers, because we don't have any.",
+      "points": [
+        "No account or sign-up",
+        "Analysis runs on your device, even offline",
+        "No ads, no tracking, no analytics",
+        "Purchases handled by Apple"
+      ],
+      "link": "Read the privacy policy"
+    },
+    "pricing": {
+      "heading": "Pricing",
+      "intro": "Start free. Upgrade to Chesstadum Plus when you want the full training.",
+      "free_title": "Free",
+      "free_items": [
+        "Import your chess.com and lichess games",
+        "Full game reviews with explanations",
+        "Your weakness profile",
+        "Three daily puzzles and the widget",
+        "Challenge a Friend"
+      ],
+      "plus_title": "Chesstadum Plus",
+      "plus_items": [
+        "The daily session aimed at your weak spots",
+        "Guess the Turning Point, Can I Take It? and Finish the Win",
+        "Rated, Streak and Rush puzzles"
+      ],
+      "plans": [
+        {
+          "name": "Yearly",
+          "price": "$14.99",
+          "period": "per year",
+          "note": "Starts with a 7-day free trial. Cancel anytime in Settings.",
+          "tag": "7-day free trial",
+          "featured": true
+        },
+        {
+          "name": "Lifetime",
+          "price": "$39.99",
+          "period": "once",
+          "note": "One purchase, no subscription."
+        }
+      ],
+      "fine_print": "Prices are in US dollars; the App Store shows the price for your country. The trial turns into the yearly subscription unless you cancel at least 24 hours before it ends. The subscription renews automatically unless you cancel it at least 24 hours before the end of the current period, and you can manage or cancel it in your App Store account settings. See the <a href=\"{terms}\">Terms of Use</a>."
+    },
+    "faq": {
+      "heading": "Questions",
+      "items": [
+        {
+          "q": "Do I need a chess.com or lichess account?",
+          "a": "You need a username on at least one of them, because Chesstadum trains you on the games you play there. You never sign in: Chesstadum only reads your public games."
+        },
+        {
+          "q": "Does it work offline?",
+          "a": "Yes. Reviews, puzzles and training all run on your iPhone. You only need a connection to fetch new games."
+        },
+        {
+          "q": "Why does a review take a little while?",
+          "a": "A full chess engine reviews every move on your iPhone instead of on a server. A quick pass comes first so you can start right away, deeper passes follow, and every review is saved."
+        },
+        {
+          "q": "What's free, and what's in Plus?",
+          "a": "Importing and reviewing your games, your weakness profile, the three daily puzzles and Challenge a Friend are free. Plus adds the daily session, the exercise modes and Rated, Streak and Rush."
+        },
+        {
+          "q": "Which devices does it run on?",
+          "a": "Chesstadum is made for iPhone and needs iOS 26 or later."
+        },
+        {
+          "q": "Is Chesstadum part of chess.com or lichess?",
+          "a": "No. Chesstadum is independent and isn't affiliated with chess.com or lichess."
+        }
+      ],
+      "more": "More answers on the <a href=\"{support}\">support page</a>, or write to <a href=\"mailto:{email}\">{email}</a>."
+    },
+    "closing": {
+      "heading": "Play stronger chess."
+    }
+  }
+}
