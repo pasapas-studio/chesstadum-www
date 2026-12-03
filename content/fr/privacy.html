@@ -7,7 +7,12 @@
     <li>Il n’y a ni compte Chesstadum ni serveur Chesstadum. Nous ne recevons jamais vos parties ni vos données d’entraînement.</li>
     <li>Vos parties sont téléchargées directement depuis chess.com et lichess, à partir des pseudos que vous saisissez, puis analysées sur votre iPhone.</li>
     <li>Les achats passent par Apple. RevenueCat les vérifie pour nous à l’aide d’un identifiant aléatoire et anonyme.</li>
+<!--if:!firebase-->
     <li>L’app ne contient ni publicité, ni outil de statistiques, ni rapport de plantage, ni pistage.</li>
+<!--endif-->
+<!--if:firebase-->
+    <li>Ni publicité ni pistage. Les rapports de plantage nous aident à corriger les bugs, et vous pouvez les désactiver. Des statistiques d’utilisation anonymes ne sont envoyées que si vous l’autorisez.</li>
+<!--endif-->
   </ul>
 </div>
 
@@ -34,7 +39,12 @@
 <ul>
   <li>Nous n’avons pas de comptes et ne vous demandons ni nom, ni adresse e-mail, ni numéro de téléphone, ni localisation.</li>
   <li>L’app n’accède ni à vos contacts, ni à vos photos, ni à l’appareil photo, ni au micro, ni à votre position.</li>
+<!--if:!firebase-->
   <li>L’app ne contient aucun logiciel de publicité, de statistiques, de rapport de plantage ou d’attribution, et n’utilise pas l’identifiant publicitaire.</li>
+<!--endif-->
+<!--if:firebase-->
+  <li>L’app ne contient aucun logiciel de publicité ou d’attribution et n’utilise pas l’identifiant publicitaire. Ses seuls outils de rapport de plantage et de statistiques d’utilisation sont les deux décrits à la section 7.</li>
+<!--endif-->
   <li>Nous ne vous pistons pas d’une app ou d’un site à l’autre, et nous ne vendons ni ne partageons de données personnelles.</li>
 </ul>
 
@@ -43,14 +53,13 @@
 <p>Chesstadum n’intègre actuellement aucun outil de rapport de plantage ni de statistiques d’utilisation. Si nous en ajoutons dans une future version, nous mettrons à jour cette politique, ainsi que les informations de confidentialité de l’App Store, avant la sortie de cette version.</p>
 <!--endif-->
 <!--if:firebase-->
-<div class="planned">
-<p>Chesstadum utilise deux services de Google pour que l’app fonctionne bien :</p>
+<p>Chesstadum utilise deux services de Google, tous deux intégrés à Firebase. Les widgets et l’extension de partage ne les contiennent pas.</p>
 <ul>
-  <li><strong>Firebase Crashlytics</strong> collecte des rapports de plantage lorsque l’app s’arrête de façon inattendue : la trace d’exécution, le modèle d’appareil, les versions du système et de l’app, et un identifiant d’installation aléatoire. Nous les utilisons uniquement pour trouver et corriger des bugs.</li>
-  <li><strong>Google Analytics pour Firebase</strong> collecte des statistiques d’utilisation, comme les écrans ouverts et les fonctionnalités utilisées, avec le modèle d’appareil, les versions du système et de l’app, le pays et un identifiant d’instance aléatoire. Nous les utilisons uniquement pour comprendre comment l’app est utilisée et l’améliorer.</li>
+  <li><strong>Firebase Crashlytics</strong> est activé par défaut. Lorsque l’app s’arrête de façon inattendue, il envoie un rapport de plantage : la trace d’exécution, le modèle d’appareil, les versions du système et de l’app, un identifiant d’installation aléatoire, l’écran ouvert et l’activité du moteur d’échecs. Nous utilisons ces rapports uniquement pour trouver et corriger des bugs. Vous pouvez les désactiver dans l’app, dans Profil, Confidentialité, Envoyer les rapports de plantage.</li>
+  <li><strong>Google Analytics pour Firebase</strong> est désactivé, sauf si vous l’autorisez, sur l’écran de fin de configuration ou plus tard dans Profil, Confidentialité, Partager les statistiques d’utilisation. Lorsqu’il est activé, l’app envoie des statistiques d’utilisation anonymes : quand vous terminez la configuration, importez des parties (seulement leur nombre), ouvrez une analyse, commencez ou terminez une séance du jour ou un mode d’entraînement, résolvez un problème, atteignez un palier de série, voyez l’offre Plus, commencez ou finalisez un achat (seulement la formule, pas le prix), répondez au problème du widget ou ouvrez un rappel. Google Analytics y ajoute le modèle d’appareil, les versions du système et de l’app, les sessions de l’app, un identifiant d’instance aléatoire et une localisation approximative, comme le pays, que Google déduit de votre adresse IP. Nous utilisons ces statistiques uniquement pour comprendre comment l’app est utilisée et l’améliorer. Si vous les désactivez, l’envoi s’arrête et l’identifiant et les statistiques enregistrés sur votre appareil sont réinitialisés.</li>
 </ul>
-<p>Aucun de ces services n’est utilisé à des fins publicitaires ni pour vous pister dans les apps et sites d’autres entreprises, et aucun ne reçoit vos parties, vos pseudos, votre nom ou votre adresse e-mail. Les identifiants publicitaires ne sont pas collectés. Google traite ces données pour notre compte conformément aux <a href="https://firebase.google.com/terms/data-processing-terms">conditions de traitement des données de Firebase</a> ; voir <a href="https://firebase.google.com/support/privacy">Confidentialité et sécurité dans Firebase</a>. Les rapports de plantage sont conservés 90 jours. Notre base légale est notre intérêt légitime à garder l’app fiable.</p>
-</div>
+<p>Aucun de ces services ne reçoit vos parties, vos coups, vos pseudos, votre nom ou votre adresse e-mail, et aucun ne reçoit d’identifiant d’utilisateur. Aucun n’est utilisé à des fins publicitaires ni pour vous pister dans les apps et sites d’autres entreprises : l’identifiant publicitaire (IDFA) n’est pas collecté, et les signaux de consentement publicitaire sont toujours réglés sur « refusé ». Google traite ces données pour notre compte conformément aux <a href="https://firebase.google.com/terms/data-processing-terms">conditions de traitement des données de Firebase</a> ; voir <a href="https://firebase.google.com/support/privacy">Confidentialité et sécurité dans Firebase</a>. Les rapports de plantage sont conservés 90 jours et les statistiques d’utilisation 2 mois.</p>
+<p>Sur l’App Store, cela est déclaré comme « Données non liées à vous » : Diagnostic, Identifiants, Données d’utilisation et Localisation, en plus des Achats.</p>
 <!--endif-->
 
 <h2>8. Ce site web</h2>
@@ -61,23 +70,36 @@
 
 <h2>10. Bases légales (RGPD)</h2>
 <p>Pour les quelques données personnelles que nous traitons, nous sommes responsable du traitement. Nous nous appuyons sur :</p>
+<!--if:!firebase-->
 <ul>
   <li><strong>l’exécution d’un contrat</strong> pour vérifier vos achats et débloquer Chesstadum Plus, via RevenueCat, qui agit en tant que sous-traitant ;</li>
   <li><strong>notre intérêt légitime</strong> pour répondre à vos e-mails et sécuriser ce site.</li>
 </ul>
 <p>RevenueCat et GitHub sont établis aux États-Unis. Les transferts de données personnelles vers ces services reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) ou sur les clauses contractuelles types de la Commission européenne.</p>
+<!--endif-->
+<!--if:firebase-->
+<ul>
+  <li><strong>l’exécution d’un contrat</strong> pour vérifier vos achats et débloquer Chesstadum Plus, via RevenueCat, qui agit en tant que sous-traitant ;</li>
+  <li><strong>notre intérêt légitime</strong> pour répondre à vos e-mails, sécuriser ce site et trouver et corriger les plantages via Firebase Crashlytics. Vous pouvez vous opposer aux rapports de plantage à tout moment en les désactivant dans l’app ;</li>
+  <li><strong>votre consentement</strong> pour les statistiques d’utilisation via Google Analytics pour Firebase. Vous pouvez le retirer à tout moment dans l’app, sans effet sur ce qui a été envoyé auparavant.</li>
+</ul>
+<p>RevenueCat et Google, qui agissent en tant que sous-traitants, ainsi que GitHub, sont établis aux États-Unis. Les transferts de données personnelles vers ces services reposent sur le cadre de protection des données UE–États-Unis (Data Privacy Framework) ou sur les clauses contractuelles types de la Commission européenne.</p>
+<!--endif-->
 
 <h2>11. Durées de conservation</h2>
-<p>Les données de l’app restent sur votre appareil jusqu’à ce que vous les supprimiez (voir ci-dessous). RevenueCat conserve les historiques d’achats anonymes aussi longtemps que nécessaire pour valider les achats et respecter les obligations comptables et légales, et les supprime à notre demande. Nous conservons les e-mails comme indiqué ci-dessus.</p>
+<p>Les données de l’app restent sur votre appareil jusqu’à ce que vous les supprimiez (voir ci-dessous). RevenueCat conserve les historiques d’achats anonymes aussi longtemps que nécessaire pour valider les achats et respecter les obligations comptables et légales, et les supprime à notre demande. Nous conservons les e-mails comme indiqué ci-dessus.<!--if:firebase--> Firebase Crashlytics conserve les rapports de plantage 90 jours, et Google Analytics conserve les statistiques d’utilisation 2 mois.<!--endif--></p>
 
 <h2>12. Vos droits</h2>
 <p>Selon l’endroit où vous vivez, vous pouvez avoir le droit d’accéder à vos données personnelles, de les rectifier, de les effacer ou de les exporter, de vous opposer à leur utilisation ou de la limiter, et de retirer votre consentement. Comme Chesstadum garde vos données sur votre appareil, vous pouvez consulter et supprimer presque tout vous-même. Pour le reste, comme l’historique d’achats anonyme conservé par RevenueCat, écrivez à <a href="mailto:{email}">{email}</a>. Nous pourrons avoir besoin de votre aide pour le retrouver, par exemple avec les références de commande de votre reçu Apple, car nous ne savons pas qui sont nos utilisateurs. Vous pouvez aussi introduire une réclamation auprès de votre autorité de protection des données, comme la CNIL en France.</p>
 <h3>Résidents de Californie (CCPA/CPRA)</h3>
-<p>Au cours des 12 derniers mois, la seule catégorie d’informations personnelles collectée via l’app a été des informations commerciales (historique d’achats), via RevenueCat, dans le but de fournir les achats que vous avez effectués. Nous ne vendons ni ne partageons d’informations personnelles au sens du droit californien, et nous n’utilisons ni ne divulguons d’informations personnelles sensibles. Vous avez le droit de savoir ce que nous collectons, de nous demander de le supprimer ou de le corriger, et de ne pas subir de discrimination pour avoir exercé ces droits. Écrivez-nous pour faire une demande.</p>
+<!--if:!firebase--><p>Au cours des 12 derniers mois, la seule catégorie d’informations personnelles collectée via l’app a été des informations commerciales (historique d’achats), via RevenueCat, dans le but de fournir les achats que vous avez effectués.<!--endif--><!--if:firebase--><p>Via l’app, nous collectons des informations commerciales (historique d’achats), via RevenueCat, pour fournir les achats que vous effectuez ; des identifiants d’appareil et des informations de diagnostic (rapports de plantage), via Firebase Crashlytics, pour corriger les bugs ; et, uniquement si vous l’autorisez, des informations d’utilisation de l’app, un identifiant d’appareil et une localisation approximative, via Google Analytics pour Firebase, pour améliorer l’app.<!--endif--> Nous ne vendons ni ne partageons d’informations personnelles au sens du droit californien, et nous n’utilisons ni ne divulguons d’informations personnelles sensibles. Vous avez le droit de savoir ce que nous collectons, de nous demander de le supprimer ou de le corriger, et de ne pas subir de discrimination pour avoir exercé ces droits. Écrivez-nous pour faire une demande.</p>
 
 <h2>13. Supprimer vos données</h2>
 <ul>
   <li>Pour retirer un compte chess.com ou lichess avec ses parties et ses analyses, ouvrez Profil dans l’app et retirez le compte.</li>
+<!--if:firebase-->
+  <li>Pour arrêter les rapports de plantage ou les statistiques d’utilisation, désactivez-les dans l’app, dans Profil, Confidentialité. Désactiver les statistiques d’utilisation réinitialise aussi l’identifiant et les statistiques enregistrés pour elles sur votre appareil.</li>
+<!--endif-->
   <li>Pour tout supprimer, supprimez l’app. Cela efface aussi les données partagées avec ses widgets et son extension de partage.</li>
   <li>Les sauvegardes de votre iPhone sont gérées par Apple : vous pouvez les supprimer dans Réglages ou sur votre ordinateur.</li>
   <li>Supprimer l’app ne résilie pas un abonnement ; consultez l’<a href="{support}">Assistance</a> pour le gérer.</li>
