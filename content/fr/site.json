@@ -6,7 +6,7 @@
   "badge_width": 171,
   "badge_alt": "Télécharger dans l’App Store",
   "tagline": "Progresse aux échecs.",
-  "line": "Tes parties ont des choses à t’apprendre. Chesstadum te dit lesquelles.",
+  "line": "Tes parties ont beaucoup à t’apprendre. Chesstadum en tire les leçons pour toi.",
   "og_alt": "Chesstadum : progresse aux échecs.",
   "skip": "Aller au contenu",
   "home_label": "Accueil Chesstadum",
@@ -72,7 +72,7 @@
         {
           "screen": "02-review",
           "eyebrow": "Analyse de partie",
-          "title": "Le pourquoi de chaque coup",
+          "title": "Comprends chacun de tes coups",
           "text": "Chaque coup classé, du coup brillant à la gaffe, avec la barre d’évaluation et le graphique que tu connais. Des explications claires montrent le coup joué, la réponse qui le réfute et la meilleure suite.",
           "points": [
             "La précision des deux joueurs",
