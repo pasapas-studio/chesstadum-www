@@ -1,0 +1,16 @@
+{
+  "url": "https://www.chesstadum.com",
+  "languages": [
+    "en",
+    "fr",
+    "es"
+  ],
+  "app_store_id": "6842194551",
+  "app_store_url": "https://apps.apple.com/app/id6842194551",
+  "support_email": "cyril@pasapas.studio",
+  "copyright_year": "2026",
+  "copyright_holder": "Cyril Chandelier",
+  "flags": {
+    "firebase": false
+  }
+}
