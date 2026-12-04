@@ -39,8 +39,11 @@ python3 scripts/brand/render.py       # refreshes the Open Graph images, which s
 ```
 
 File names need the scene number and name, as fastlane writes them (`…01-today.png` through
-`…07-challenge.png`). The home page uses those seven scenes; their alt text is in each
-`site.json` under `home.screens`.
+`…07-challenge.png`). The home page uses all of them except 05-weakness, plus four scenes for the
+1.1 training modes (08-lesson, 09-moments, 10-time-trouble, 11-opening-repair) that aren't in the
+App Store set: they were framed with the app's MarketingFrameRenderer (`make frames` with the mode
+renders as raw input) and converted with `scripts/screens.sh`, so rerun both when they change.
+The alt text is in each `site.json` under `home.screens`.
 
 **Turn on the Firebase section of the privacy policy.** When Crashlytics and Analytics ship in the
 app, set `"firebase": true` under `flags` in `config.json`. Each privacy policy keeps the text

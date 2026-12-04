@@ -78,10 +78,10 @@ def screens(lang):
             for f in sorted(source.glob("*-600.webp"))}
 
 
-def screenshot(src, alt, eager=False):
+def screenshot(src, alt, eager=False, sizes="(min-width: 900px) 340px, 72vw"):
     loading = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (f'<img class="shot" src="{src}-600.webp" srcset="{src}-600.webp 600w, {src}-1000.webp 1000w" '
-            f'sizes="(min-width: 900px) 340px, 72vw" width="600" height="1304" alt="{esc(alt)}" {loading}>')
+            f'sizes="{sizes}" width="600" height="1304" alt="{esc(alt)}" {loading}>')
 
 
 def badge(t, extra_class=""):
@@ -188,13 +188,20 @@ def home(lang, t):
     def shot(name, eager=False):
         return screenshot(shots[name], alts[name], eager)
 
+    def feature_art(f):
+        if "screens" in f:
+            pair = "".join(screenshot(shots[n], alts[n], sizes="(min-width: 900px) 230px, 42vw") for n in f["screens"])
+            return f'<div class="feature-art pair">{pair}</div>'
+        return f'<div class="feature-art">{shot(f["screen"])}</div>'
+
     steps = "".join(
         f'<li class="step"><span class="step-num" aria-hidden="true">{i}</span><h3>{esc(s["title"])}</h3><p>{s["text"]}</p></li>'
         for i, s in enumerate(h["how"]["steps"], 1))
     features = "".join(
-        f'<article class="feature"><div class="feature-art">{shot(f["screen"])}</div>'
+        f'<article class="feature">{feature_art(f)}'
         f'<div class="feature-text"><p class="eyebrow">{esc(f["eyebrow"])}</p><h3>{esc(f["title"])}</h3><p>{f["text"]}</p>'
         + ("<ul class=\"ticks\">" + "".join(f"<li>{esc(x)}</li>" for x in f.get("points", [])) + "</ul>" if f.get("points") else "")
+        + ("<dl class=\"modes\">" + "".join(f"<div><dt>{esc(m['name'])}</dt><dd>{m['text']}</dd></div>" for m in f["modes"]) + "</dl>" if f.get("modes") else "")
         + "</div></article>"
         for f in h["features"]["items"])
     mentors = "".join(

@@ -34,7 +34,7 @@
     "home": "Retour à Chesstadum"
   },
   "home": {
-    "description": "Chesstadum transforme tes parties chess.com et lichess en entraînement : chaque partie analysée sur ton iPhone, des puzzles et des exercices tirés de tes erreurs, et une séance quotidienne ciblée sur tes points faibles. Sans compte.",
+    "description": "Chesstadum transforme tes parties chess.com et lichess en entraînement : chaque partie analysée sur ton iPhone, des leçons, des puzzles et des exercices tirés de tes erreurs, et une séance quotidienne ciblée sur tes points faibles. Sans compte.",
     "hero": {
       "sub": "Chaque partie que tu joues sur chess.com ou lichess, analysée sur ton iPhone et transformée en séance quotidienne ciblée sur tes points faibles. Privé, hors ligne, sans compte.",
       "note": "Téléchargement gratuit. Pour iPhone, iOS 26 ou version ultérieure."
@@ -46,7 +46,11 @@
       "04-puzzles": "L’écran des puzzles : Classé, Série, Rush et les puzzles du jour.",
       "05-weakness": "Le profil de faiblesses, mesuré sur tes parties récentes.",
       "06-homescreen": "Le widget du puzzle du jour sur l’écran d’accueil de l’iPhone.",
-      "07-challenge": "Défie un ami : un moment de ta partie transformé en image de puzzle à partager."
+      "07-challenge": "Défie un ami : un moment de ta partie transformé en image de puzzle à partager.",
+      "08-lesson": "Une leçon : le mentor explique pourquoi un coup tiré de ta partie fonctionne, avant que tu le joues toi-même.",
+      "09-moments": "Moments : tous les moments ratés de tes parties récentes, avec Résous-le, Apprends-le et Analyse-le.",
+      "10-time-trouble": "Zeitnot : trouver un coup sûr, pendule en marche, dans une position tirée de ta partie.",
+      "11-opening-repair": "Corrige ton ouverture : s’entraîner à jouer un meilleur coup là où tes parties dérapaient dans la Caro-Kann."
     },
     "how": {
       "heading": "Comment ça marche",
@@ -62,7 +66,7 @@
         },
         {
           "title": "Entraîne-toi sur tes erreurs",
-          "text": "Tes erreurs reviennent sous forme de puzzles et d’exercices, dans une séance quotidienne de trois à cinq éléments ciblée sur ton point faible."
+          "text": "Ton mentor transforme tes erreurs en leçons, en puzzles et en exercices, dans une séance quotidienne de trois à cinq éléments ciblée sur ton point faible."
         }
       ]
     },
@@ -80,6 +84,22 @@
           ]
         },
         {
+          "screen": "08-lesson",
+          "eyebrow": "Leçons",
+          "title": "Ton mentor décortique tes erreurs",
+          "text": "Une leçon reprend un moment d’une partie récente où tu es passé à côté du bon coup, ou où tu as laissé filer l’avantage, et ton mentor te l’explique pas à pas : la position, ton coup, ce que voyait le moteur et pourquoi ça marche. Ensuite, à toi de jouer, si tu en as envie. Une leçon par jour est gratuite."
+        },
+        {
+          "screen": "09-moments",
+          "eyebrow": "Moments",
+          "title": "Tous tes moments ratés, au même endroit",
+          "text": "Touche Tactiques ratées, ou une autre carte de faiblesse dans ton profil, pour retrouver chaque moment qui se cache derrière et ce qu’il t’a coûté. Résous-le en puzzle, apprends-le en leçon ou rouvre-le dans l’analyse.",
+          "points": [
+            "Les plus récents ou les plus coûteux d’abord",
+            "Filtre par thème tactique, ou par victoire ratée"
+          ]
+        },
+        {
           "screen": "03-finish",
           "eyebrow": "Entraînement",
           "title": "Des exercices tirés de tes positions",
@@ -92,10 +112,23 @@
           "text": "Des puzzles classés avec ton propre classement, Série, où une seule erreur t’arrête, Rush contre la montre, et trois puzzles du jour. Les positions de tes propres parties s’invitent dans le lot."
         },
         {
-          "screen": "05-weakness",
+          "screens": [
+            "10-time-trouble",
+            "11-opening-repair"
+          ],
           "eyebrow": "Profil de faiblesses",
-          "title": "Cible tes vrais points faibles",
-          "text": "Conversion des positions gagnantes, combativité dans les positions perdues, gaffes en zeitnot, tactiques manquées, précision dans l’ouverture et par phase de jeu, mesurées sur tes parties récentes, avec le nombre de parties derrière chaque chiffre."
+          "title": "Repère tes points faibles, puis travaille-les",
+          "text": "Ton profil mesure sur tes parties récentes la conversion des positions gagnantes, la combativité dans les positions perdues, les gaffes en zeitnot, les tactiques manquées, la précision dans l’ouverture et par phase de jeu, avec le nombre de parties derrière chaque chiffre. Deux modes s’attaquent ensuite à ce qu’il révèle :",
+          "modes": [
+            {
+              "name": "Zeitnot",
+              "text": "Rejoue les positions où tu as gaffé faute de temps, avec encore moins de temps à la pendule. Pas besoin du meilleur coup : un coup sûr suffit."
+            },
+            {
+              "name": "Corrige ton ouverture",
+              "text": "Débusque le coup de tes ouvertures qui te coûte des parties, puis te fait répéter la correction à intervalles espacés jusqu’à ce qu’elle devienne un réflexe."
+            }
+          ]
         },
         {
           "screen": "06-homescreen",
@@ -163,7 +196,7 @@
         },
         {
           "q": "Qu’est-ce qui est gratuit, et qu’apporte Plus ?",
-          "a": "L’import et l’analyse de tes parties, ton profil de faiblesses, les trois puzzles du jour et Défie un ami sont gratuits. Plus ajoute la séance quotidienne, les modes d’exercice, et les puzzles Classé, Série et Rush."
+          "a": "L’import et l’analyse de tes parties, ton profil de faiblesses, la liste de tes moments ratés, les trois puzzles du jour, Défie un ami et une leçon par jour sont gratuits. Plus débloque toutes les leçons, la séance quotidienne, tous les modes d’entraînement, dont Zeitnot et Corrige ton ouverture, et les puzzles Classé, Série et Rush."
         },
         {
           "q": "Sur quels appareils ça marche ?",

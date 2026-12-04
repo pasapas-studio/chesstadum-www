@@ -34,7 +34,7 @@
     "home": "Volver a Chesstadum"
   },
   "home": {
-    "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu iPhone, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.",
+    "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu iPhone, lecciones, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.",
     "hero": {
       "sub": "Cada partida que juegas en chess.com o lichess, revisada en tu iPhone y convertida en una sesión diaria centrada en tus puntos débiles. Privado, sin conexión y sin cuenta.",
       "note": "Descarga gratuita. Para iPhone con iOS 26 o posterior."
@@ -46,7 +46,11 @@
       "04-puzzles": "La pantalla de problemas: Clasificatorio, Racha, Rush y los problemas del día.",
       "05-weakness": "El perfil de debilidades, medido en tus partidas recientes.",
       "06-homescreen": "El widget del problema del día en la pantalla de inicio del iPhone.",
-      "07-challenge": "Reta a un amigo: un momento de tu partida convertido en una imagen de problema para compartir."
+      "07-challenge": "Reta a un amigo: un momento de tu partida convertido en una imagen de problema para compartir.",
+      "08-lesson": "Una lección: el mentor explica por qué funciona una jugada de tu propia partida antes de que te toque jugarla.",
+      "09-moments": "Momentos: todos los momentos fallidos de tus partidas recientes, con Resuélvelo, Apréndelo y Revísalo.",
+      "10-time-trouble": "Apuro de tiempo: encontrar una jugada segura con el reloj corriendo, en una posición de tu propia partida.",
+      "11-opening-repair": "Corrige tu apertura: practicar una jugada mejor justo donde tus partidas se torcían en la Caro-Kann."
     },
     "how": {
       "heading": "Cómo funciona",
@@ -62,7 +66,7 @@
         },
         {
           "title": "Entrena con tus propios errores",
-          "text": "Tus fallos vuelven como problemas y ejercicios, en una sesión diaria de tres a cinco elementos centrada en tu punto más débil."
+          "text": "Tu mentor convierte tus fallos en lecciones, problemas y ejercicios, en una sesión diaria de tres a cinco elementos centrada en tu punto más débil."
         }
       ]
     },
@@ -80,6 +84,22 @@
           ]
         },
         {
+          "screen": "08-lesson",
+          "eyebrow": "Lecciones",
+          "title": "Tu mentor te explica tus errores",
+          "text": "Una lección toma un momento de una partida reciente en el que se te escapó la jugada buena o regalaste la ventaja, y tu mentor te lo explica paso a paso: la posición, tu jugada, lo que veía el motor y por qué funciona. Después te toca a ti, si quieres. Una lección al día es gratis."
+        },
+        {
+          "screen": "09-moments",
+          "eyebrow": "Momentos",
+          "title": "Todos tus momentos fallidos, en un solo lugar",
+          "text": "Toca Tácticas falladas, o cualquier otra tarjeta de debilidad de tu perfil, para ver cada momento que hay detrás y lo que te costó. Resuélvelo como problema, apréndelo con una lección o ábrelo en la revisión.",
+          "points": [
+            "Los más recientes o los más costosos primero",
+            "Filtrados por tema táctico o por victorias perdidas"
+          ]
+        },
+        {
           "screen": "03-finish",
           "eyebrow": "Entrenamiento",
           "title": "Ejercicios con tus propias posiciones",
@@ -92,10 +112,23 @@
           "text": "Problemas clasificatorios con tu propia puntuación, Racha, donde un solo fallo la termina, Rush contra el reloj y tres problemas del día. Las posiciones de tus propias partidas también se suman."
         },
         {
-          "screen": "05-weakness",
+          "screens": [
+            "10-time-trouble",
+            "11-opening-repair"
+          ],
           "eyebrow": "Perfil de debilidades",
-          "title": "Ataca tus puntos débiles",
-          "text": "Conversión de partidas ganadas, resistencia en posiciones malas, errores graves con poco tiempo, tácticas que se te escaparon, precisión en la apertura y por fase de la partida, medidos en tus partidas recientes y con el número de partidas detrás de cada dato."
+          "title": "Encuentra tus puntos débiles y entrénalos",
+          "text": "Tu perfil mide en tus partidas recientes la conversión de partidas ganadas, la resistencia en posiciones malas, los errores graves con poco tiempo, las tácticas que se te escaparon y la precisión en la apertura y por fase de la partida, con el número de partidas detrás de cada dato. Luego, dos modos van a por lo que encuentra:",
+          "modes": [
+            {
+              "name": "Apuro de tiempo",
+              "text": "Repite las posiciones en las que cometiste un error grave con poco tiempo, ahora con todavía menos. No hace falta la mejor jugada: basta con una segura."
+            },
+            {
+              "name": "Corrige tu apertura",
+              "text": "Encuentra la jugada de tus aperturas que te sigue costando partidas y te hace practicar la corrección con repetición espaciada hasta que te salga sola."
+            }
+          ]
         },
         {
           "screen": "06-homescreen",
@@ -163,7 +196,7 @@
         },
         {
           "q": "¿Qué es gratis y qué incluye Plus?",
-          "a": "Importar y revisar tus partidas, tu perfil de debilidades, los tres problemas del día y Reta a un amigo son gratis. Plus añade la sesión diaria, los modos de ejercicio y los problemas Clasificatorio, Racha y Rush."
+          "a": "Importar y revisar tus partidas, tu perfil de debilidades, la lista de tus momentos fallidos, los tres problemas del día, Reta a un amigo y una lección al día son gratis. Plus añade lecciones ilimitadas, la sesión diaria, todos los modos de entrenamiento, incluidos Apuro de tiempo y Corrige tu apertura, y los problemas Clasificatorio, Racha y Rush."
         },
         {
           "q": "¿En qué dispositivos funciona?",
