@@ -167,6 +167,15 @@ section { padding: 64px 0; }
   .feature:nth-child(odd of .feature) .feature-art { order: 2; }
 }
 
+.feature-art.pair { gap: 4vw; align-items: flex-start; }
+.feature-art.pair .shot { width: min(42vw, 230px); border-radius: 20px; }
+.feature-art.pair .shot:last-child { margin-top: 48px; }
+.modes { margin: 0; display: grid; gap: 12px; }
+.modes div { background: var(--card); border: 2px solid var(--border); border-radius: var(--radius); box-shadow: 0 4px 0 var(--border-strong); padding: 16px 20px; }
+.modes dt { font-weight: 900; font-size: 1.15rem; }
+.modes dd { margin: 4px 0 0; color: var(--ink-2); }
+@media (min-width: 900px) { .feature-art.pair { gap: 24px; } }
+
 .ticks { list-style: none; padding: 0; margin: 0 0 1em; }
 .ticks li { position: relative; padding-left: 32px; margin: 0 0 8px; }
 .ticks li::before { content: ""; position: absolute; left: 0; top: 0.2em; width: 22px; height: 22px; border-radius: 7px; background: var(--moss) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 16px no-repeat; }

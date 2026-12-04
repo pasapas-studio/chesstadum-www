@@ -34,7 +34,7 @@
     "home": "Back to Chesstadum"
   },
   "home": {
-    "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your iPhone, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.",
+    "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your iPhone, Lessons, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.",
     "hero": {
       "sub": "Every game you play on chess.com or lichess, reviewed on your iPhone and turned into a daily session aimed at your weak spots. Private, offline, no account.",
       "note": "Free to download. For iPhone, iOS 26 or later."
@@ -46,7 +46,11 @@
       "04-puzzles": "The puzzles screen with Rated, Streak, Rush and the daily puzzles.",
       "05-weakness": "The weakness profile, measured over your recent games.",
       "06-homescreen": "The daily puzzle widget on the iPhone Home Screen.",
-      "07-challenge": "Challenge a Friend: a moment from your game turned into a shareable puzzle image."
+      "07-challenge": "Challenge a Friend: a moment from your game turned into a shareable puzzle image.",
+      "08-lesson": "A Lesson: the mentor explains why a move from your own game works, before your turn to play it.",
+      "09-moments": "Moments: every missed moment from your recent games, with Puzzle it, Learn it and Review it.",
+      "10-time-trouble": "Time Trouble: finding a safe move against a ticking clock in a position from your own game.",
+      "11-opening-repair": "Opening Repair: drilling a better move where your games kept going wrong in the Caro-Kann."
     },
     "how": {
       "heading": "How it works",
@@ -62,7 +66,7 @@
         },
         {
           "title": "Train on your own mistakes",
-          "text": "Your misses come back as puzzles and drills, in a daily session of three to five items aimed at your weakest area."
+          "text": "Your mentor turns your misses into Lessons, puzzles and drills, in a daily session of three to five items aimed at your weakest area."
         }
       ]
     },
@@ -80,6 +84,22 @@
           ]
         },
         {
+          "screen": "08-lesson",
+          "eyebrow": "Lessons",
+          "title": "Your mistakes, explained by your mentor",
+          "text": "A Lesson takes a moment from a recent game where you missed the move or gave the advantage away, and your mentor walks you through it: the position, what you played, what the engine saw and why it works. Then it's your turn to find the move, if you want to. One Lesson a day is free."
+        },
+        {
+          "screen": "09-moments",
+          "eyebrow": "Moments",
+          "title": "Every missed moment in one place",
+          "text": "Tap Missed tactics, or any other weakness card in your Profile, to see every moment behind it and what each one cost you. Puzzle it out, learn it in a Lesson, or open it in the review.",
+          "points": [
+            "Sorted by most recent or by biggest swing",
+            "Filtered by motif, or by missed wins"
+          ]
+        },
+        {
           "screen": "03-finish",
           "eyebrow": "Training",
           "title": "Drills from your own positions",
@@ -92,10 +112,23 @@
           "text": "Rated puzzles with your own puzzle rating, Streak, where one mistake ends it, Rush against the clock, and three daily puzzles. Positions from your own games join the mix."
         },
         {
-          "screen": "05-weakness",
+          "screens": [
+            "10-time-trouble",
+            "11-opening-repair"
+          ],
           "eyebrow": "Weakness profile",
-          "title": "Know what to work on next",
-          "text": "Converting wins, saving bad positions, blunders under time pressure, missed tactics, opening accuracy and accuracy by phase, measured over your recent games, with the sample sizes behind each number."
+          "title": "Find your weak spots, then train them",
+          "text": "Your profile measures converting wins, saving bad positions, blunders under time pressure, missed tactics, opening accuracy and accuracy by phase over your recent games, with the sample sizes behind each number. Two modes then go after what it finds:",
+          "modes": [
+            {
+              "name": "Time Trouble",
+              "text": "Replay the positions where you blundered on a low clock, against an even tighter one. You don't need the best move: a safe one is enough."
+            },
+            {
+              "name": "Opening Repair",
+              "text": "Finds the move in your openings that keeps costing you, then drills the fix with spaced repetition until it sticks."
+            }
+          ]
         },
         {
           "screen": "06-homescreen",
@@ -163,7 +196,7 @@
         },
         {
           "q": "What's free, and what's in Plus?",
-          "a": "Importing and reviewing your games, your weakness profile, the three daily puzzles and Challenge a Friend are free. Plus adds the daily session, the exercise modes and Rated, Streak and Rush."
+          "a": "Importing and reviewing your games, your weakness profile, the list of your missed moments, the three daily puzzles, Challenge a Friend and one Lesson a day are free. Plus adds unlimited Lessons, the daily session, every training mode, including Time Trouble and Opening Repair, and Rated, Streak and Rush."
         },
         {
           "q": "Which devices does it run on?",
