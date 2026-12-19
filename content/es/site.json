@@ -37,7 +37,7 @@
     "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu iPhone, lecciones, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.",
     "hero": {
       "sub": "Cada partida que juegas en chess.com o lichess, revisada en tu iPhone y convertida en una sesión diaria centrada en tus puntos débiles. Privado, sin conexión y sin cuenta.",
-      "note": "Descarga gratuita. Para iPhone con iOS 26 o posterior."
+      "note": "Descarga gratuita. Para iPhone con iOS 18 o posterior."
     },
     "screens": {
       "01-today": "La pantalla Hoy: una sesión diaria creada con tus partidas, con tu racha y tu puntuación de problemas.",
@@ -200,7 +200,7 @@
         },
         {
           "q": "¿En qué dispositivos funciona?",
-          "a": "Chesstadum está hecho para iPhone y necesita iOS 26 o posterior."
+          "a": "Chesstadum está hecho para iPhone y necesita iOS 18 o posterior."
         },
         {
           "q": "¿Chesstadum forma parte de chess.com o lichess?",
