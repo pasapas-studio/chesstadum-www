@@ -37,7 +37,7 @@
     "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your iPhone, Lessons, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.",
     "hero": {
       "sub": "Every game you play on chess.com or lichess, reviewed on your iPhone and turned into a daily session aimed at your weak spots. Private, offline, no account.",
-      "note": "Free to download. For iPhone, iOS 26 or later."
+      "note": "Free to download. For iPhone, iOS 18 or later."
     },
     "screens": {
       "01-today": "The Today screen: a daily session built from your own games, with a streak and a puzzle rating.",
@@ -200,7 +200,7 @@
         },
         {
           "q": "Which devices does it run on?",
-          "a": "Chesstadum is made for iPhone and needs iOS 26 or later."
+          "a": "Chesstadum is made for iPhone and needs iOS 18 or later."
         },
         {
           "q": "Is Chesstadum part of chess.com or lichess?",
