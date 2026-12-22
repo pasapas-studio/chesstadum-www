@@ -17,7 +17,7 @@ Pushing to `main` builds and deploys the site with `.github/workflows/pages.yml`
 
 | Path | What |
 | --- | --- |
-| `config.json` | Site URL, App Store ID and link, support email, languages, feature flags |
+| `config.json` | Site URL, App Store ID and link, Google Play link, support email, languages, feature flags |
 | `content/<lang>/site.json` | The header, footer and 404 text, and all of the home page copy |
 | `content/<lang>/<page>.html` | Privacy, Terms, Support and Acknowledgements; each opens with a JSON comment holding its title and description |
 | `static/` | Copied as is: CSS, fonts, images, icons, `CNAME` |
@@ -49,6 +49,20 @@ The alt text is in each `site.json` under `home.screens`.
 app, set `"firebase": true` under `flags` in `config.json`. Each privacy policy keeps the text
 for both states between `<!--if:firebase-->` and `<!--if:!firebase-->` markers. Check that text
 against what the app actually sends, and update the App Store privacy answers at the same time.
+
+**Turn on Google Play.** Set `"play_store": true` under `flags` in `config.json` only once the
+Android app's Google Play listing is live, never before: until then the site must not mention Android.
+The flag adds Google's "Get it on Google Play" badge next to the App Store badge in the hero and the
+closing call to action, the hero note and device answer under `play_store` in each `site.json`, the
+Google trademark line in the footer, and the Android text in Support, Terms, Privacy and
+Acknowledgements. That text sits between `<!--if:play_store-->` and `<!--endif-->` markers, with
+`<!--if:!play_store-->` around the iPhone-only text it replaces (blocks can nest), and `site.css`
+uses `/*if:play_store*/` the same way. The markers are placed so that, with the flag off, the built
+pages are byte-identical to a site without any Android text. The badges in
+`static/img/badges/<locale>-google-play.png` are Google's official PNGs from
+play.google.com/intl/en_us/badges with only the transparent padding cropped: don't recolour,
+redraw or resize them below the App Store badge's height. When you flip the flag, update the "Last
+updated" date of Terms and Privacy and check Privacy against the Play Console Data safety answers.
 
 **Change legal text.** The site names no prices: the App Store shows them, so a price change needs no site update.
 Update the "Last updated" date in a legal page's JSON comment when its text changes. The English

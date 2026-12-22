@@ -5,6 +5,15 @@
   "badge_locale": "en-us",
   "badge_width": 162,
   "badge_alt": "Download on the App Store",
+  "play_store": {
+    "badge_alt": "Get it on Google Play",
+    "badge_width": 181,
+    "legal": "Android, Google Play and the Google Play logo are trademarks of Google LLC.",
+    "hero_note": "Free to download on iPhone and Android.",
+    "faq": {
+      "Which devices does it run on?": "Chesstadum runs on iPhone and on Android. The <a href=\"{support}\">support page</a> lists the system version each one needs."
+    }
+  },
   "tagline": "Play stronger chess.",
   "line": "Learn from your own games and know what to work on next.",
   "og_alt": "Chesstadum: Play stronger chess.",

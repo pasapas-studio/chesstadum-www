@@ -135,6 +135,10 @@ a:hover { text-decoration-thickness: 2px; }
 .cta-note { margin: 0; color: var(--ink-2); font-size: 0.95rem; }
 .badge { display: inline-block; line-height: 0; border-radius: 10px; }
 .badge img { height: 54px; width: auto; }
+/*if:play_store*/
+.badges { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 18px; }
+.closing .badge img { border-radius: 0; box-shadow: none; margin-bottom: 0; }
+/*endif*/
 .hero-art { display: flex; justify-content: center; }
 .shot { display: block; width: min(72vw, 340px); height: auto; border-radius: 28px; box-shadow: 0 8px 0 var(--border-strong), 0 24px 48px rgba(0, 0, 0, 0.12); }
 .hero-art .shot { transform: rotate(2deg); }

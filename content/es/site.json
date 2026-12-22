@@ -5,6 +5,15 @@
   "badge_locale": "es-es",
   "badge_width": 162,
   "badge_alt": "Descárgalo en el App Store",
+  "play_store": {
+    "badge_alt": "Disponible en Google Play",
+    "badge_width": 182,
+    "legal": "Android, Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+    "hero_note": "Descarga gratuita en iPhone y Android.",
+    "faq": {
+      "¿En qué dispositivos funciona?": "Chesstadum funciona en iPhone y en Android. En la <a href=\"{support}\">página de soporte</a> tienes la versión del sistema que necesita cada uno."
+    }
+  },
   "tagline": "Juega mejor al ajedrez.",
   "line": "Tus partidas tienen mucho que enseñarte. Chesstadum te dice qué.",
   "og_alt": "Chesstadum: Juega mejor al ajedrez.",
