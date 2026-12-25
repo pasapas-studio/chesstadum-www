@@ -13,6 +13,6 @@
   "copyright_holder": "Pas a Pas Studio LLC",
   "flags": {
     "firebase": true,
-    "play_store": false
+    "play_store": true
   }
 }

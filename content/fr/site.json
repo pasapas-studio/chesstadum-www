@@ -9,9 +9,9 @@
     "badge_alt": "Disponible sur Google Play",
     "badge_width": 182,
     "legal": "Android, Google Play et le logo Google Play sont des marques de Google LLC.",
-    "hero_note": "Téléchargement gratuit sur iPhone et Android.",
+    "hero_note": "Téléchargement gratuit. Pour iPhone (iOS 18 ou version ultérieure) et téléphones Android 64 bits (Android 9 ou version ultérieure).",
     "faq": {
-      "Sur quels appareils ça marche ?": "Chesstadum tourne sur iPhone et sur Android. La version du système qu’il te faut est indiquée sur la <a href=\"{support}\">page d’assistance</a>."
+      "Sur quels appareils ça marche ?": "Chesstadum tourne sur iPhone avec iOS 18 ou version ultérieure, et sur les téléphones Android 64 bits à partir d’Android 9."
     }
   },
   "tagline": "Progresse aux échecs.",
@@ -43,9 +43,9 @@
     "home": "Retour à Chesstadum"
   },
   "home": {
-    "description": "Chesstadum transforme tes parties chess.com et lichess en entraînement : chaque partie analysée sur ton iPhone, des leçons, des puzzles et des exercices tirés de tes erreurs, et une séance quotidienne ciblée sur tes points faibles. Sans compte.",
+    "description": "Chesstadum transforme tes parties chess.com et lichess en entraînement : chaque partie analysée sur ton téléphone, des leçons, des puzzles et des exercices tirés de tes erreurs, et une séance quotidienne ciblée sur tes points faibles. Sans compte.<!--if:play_store--> Sur iPhone et Android.<!--endif-->",
     "hero": {
-      "sub": "Chaque partie que tu joues sur chess.com ou lichess, analysée sur ton iPhone et transformée en séance quotidienne ciblée sur tes points faibles. Privé, hors ligne, sans compte.",
+      "sub": "Chaque partie que tu joues sur chess.com ou lichess, analysée sur ton téléphone et transformée en séance quotidienne ciblée sur tes points faibles. Privé, hors ligne, sans compte.",
       "note": "Téléchargement gratuit. Pour iPhone, iOS 18 ou version ultérieure."
     },
     "screens": {
@@ -70,7 +70,7 @@
           "text": "Saisis ton pseudo chess.com ou lichess. Chesstadum récupère tes parties publiques récentes directement sur le site, puis suit les nouvelles. Sans compte ni mot de passe."
         },
         {
-          "title": "Chaque partie analysée sur ton iPhone",
+          "title": "Chaque partie analysée sur ton téléphone",
           "text": "Un moteur d’échecs sur ton appareil classe chaque coup, du coup brillant à la gaffe, et t’explique ce que tu as manqué. Rien n’est envoyé."
         },
         {
@@ -179,12 +179,12 @@
     },
     "privacy": {
       "heading": "Tout reste sur ton téléphone",
-      "text": "Tes parties sont téléchargées directement depuis chess.com et lichess et analysées sur ton iPhone. Pas de compte Chesstadum, pas de publicité, pas de pistage, et tes parties ne passent jamais par nos serveurs : nous n’en avons pas.",
+      "text": "Tes parties sont téléchargées directement depuis chess.com et lichess et analysées sur ton téléphone. Pas de compte Chesstadum, pas de publicité, pas de pistage, et tes parties ne passent jamais par nos serveurs : nous n’en avons pas.",
       "points": [
         "Ni compte ni inscription",
         "L’analyse tourne sur ton appareil, même hors ligne",
-        "Ni publicité, ni pistage, ni statistiques d’usage",
-        "Paiements gérés par Apple"
+        "Ni publicité ni pistage",
+        "Paiements gérés par Apple<!--if:play_store--> ou Google Play<!--endif-->"
       ],
       "link": "Lire la politique de confidentialité"
     },
@@ -197,11 +197,11 @@
         },
         {
           "q": "Est-ce que ça marche hors ligne ?",
-          "a": "Oui. Les analyses, les puzzles et l’entraînement tournent sur ton iPhone. Il te faut une connexion seulement pour récupérer de nouvelles parties."
+          "a": "Oui. Les analyses, les puzzles et l’entraînement tournent sur ton téléphone. Il te faut une connexion seulement pour récupérer de nouvelles parties."
         },
         {
           "q": "Pourquoi une analyse prend-elle un peu de temps ?",
-          "a": "Un vrai moteur d’échecs analyse chaque coup sur ton iPhone, pas sur un serveur. Une première analyse rapide te permet de commencer tout de suite, l’analyse approfondie suit, et chaque analyse est enregistrée."
+          "a": "Un vrai moteur d’échecs analyse chaque coup sur ton téléphone, pas sur un serveur. Une première analyse rapide te permet de commencer tout de suite, l’analyse approfondie suit, et chaque analyse est enregistrée."
         },
         {
           "q": "Qu’est-ce qui est gratuit, et qu’apporte Plus ?",
