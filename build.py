@@ -41,7 +41,7 @@ def output_file(lang, page):
 
 
 def load_strings(lang):
-    return json.loads((ROOT / "content" / lang / "site.json").read_text())
+    return json.loads(apply_flags((ROOT / "content" / lang / "site.json").read_text()))
 
 
 def flag(name):

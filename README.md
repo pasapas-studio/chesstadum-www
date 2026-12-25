@@ -53,7 +53,7 @@ against what the app actually sends, and update the App Store privacy answers at
 **Turn on Google Play.** Set `"play_store": true` under `flags` in `config.json` only once the
 Android app's Google Play listing is live, never before: until then the site must not mention Android.
 The flag adds Google's "Get it on Google Play" badge next to the App Store badge in the hero and the
-closing call to action, the hero note and device answer under `play_store` in each `site.json`, the
+closing call to action, the hero note and device answer under `play_store` in each `site.json` (which can use the markers below too), the
 Google trademark line in the footer, and the Android text in Support, Terms, Privacy and
 Acknowledgements. That text sits between `<!--if:play_store-->` and `<!--endif-->` markers, with
 `<!--if:!play_store-->` around the iPhone-only text it replaces (blocks can nest), and `site.css`

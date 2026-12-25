@@ -9,9 +9,9 @@
     "badge_alt": "Disponible en Google Play",
     "badge_width": 182,
     "legal": "Android, Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
-    "hero_note": "Descarga gratuita en iPhone y Android.",
+    "hero_note": "Descarga gratuita. Para iPhone con iOS 18 o posterior y teléfonos de 64 bits con Android 9 o posterior.",
     "faq": {
-      "¿En qué dispositivos funciona?": "Chesstadum funciona en iPhone y en Android. En la <a href=\"{support}\">página de soporte</a> tienes la versión del sistema que necesita cada uno."
+      "¿En qué dispositivos funciona?": "Chesstadum funciona en iPhone con iOS 18 o posterior y en teléfonos Android de 64 bits con Android 9 o posterior."
     }
   },
   "tagline": "Juega mejor al ajedrez.",
@@ -43,9 +43,9 @@
     "home": "Volver a Chesstadum"
   },
   "home": {
-    "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu iPhone, lecciones, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.",
+    "description": "Chesstadum convierte tus partidas de chess.com y lichess en entrenamiento: cada partida revisada en tu teléfono, lecciones, problemas y ejercicios a partir de tus errores y una sesión diaria centrada en tus puntos débiles. Sin cuenta.<!--if:play_store--> Para iPhone y Android.<!--endif-->",
     "hero": {
-      "sub": "Cada partida que juegas en chess.com o lichess, revisada en tu iPhone y convertida en una sesión diaria centrada en tus puntos débiles. Privado, sin conexión y sin cuenta.",
+      "sub": "Cada partida que juegas en chess.com o lichess, revisada en tu teléfono y convertida en una sesión diaria centrada en tus puntos débiles. Privado, sin conexión y sin cuenta.",
       "note": "Descarga gratuita. Para iPhone con iOS 18 o posterior."
     },
     "screens": {
@@ -70,7 +70,7 @@
           "text": "Escribe tu usuario de chess.com o lichess. Chesstadum descarga tus partidas públicas recientes directamente del sitio y se mantiene al día mientras juegas. Sin cuenta ni contraseña."
         },
         {
-          "title": "Cada partida, revisada en tu iPhone",
+          "title": "Cada partida, revisada en tu teléfono",
           "text": "Un motor de ajedrez en tu dispositivo clasifica cada jugada, de brillante a error grave, y te explica lo que se te escapó. No se sube nada."
         },
         {
@@ -179,12 +179,12 @@
     },
     "privacy": {
       "heading": "Todo se queda en tu teléfono",
-      "text": "Tus partidas llegan directamente de chess.com y lichess y se analizan en tu iPhone. No hay cuenta de Chesstadum, ni anuncios, ni rastreo, y tus partidas nunca pasan por nuestros servidores, porque no tenemos.",
+      "text": "Tus partidas llegan directamente de chess.com y lichess y se analizan en tu teléfono. No hay cuenta de Chesstadum, ni anuncios, ni rastreo, y tus partidas nunca pasan por nuestros servidores, porque no tenemos.",
       "points": [
         "Sin cuenta ni registro",
         "El análisis se hace en tu dispositivo, incluso sin conexión",
-        "Sin anuncios, sin rastreo, sin analíticas",
-        "Los pagos los gestiona Apple"
+        "Sin anuncios ni rastreo",
+        "Los pagos los gestiona Apple<!--if:play_store--> o Google Play<!--endif-->"
       ],
       "link": "Leer la política de privacidad"
     },
@@ -197,11 +197,11 @@
         },
         {
           "q": "¿Funciona sin conexión?",
-          "a": "Sí. Las revisiones, los problemas y el entrenamiento se hacen en tu iPhone. Solo necesitas conexión para descargar partidas nuevas."
+          "a": "Sí. Las revisiones, los problemas y el entrenamiento se hacen en tu teléfono. Solo necesitas conexión para descargar partidas nuevas."
         },
         {
           "q": "¿Por qué tarda un poco una revisión?",
-          "a": "Un motor de ajedrez completo revisa cada jugada en tu iPhone en lugar de en un servidor. Primero hace un análisis rápido para que puedas empezar enseguida, luego llega el análisis profundo, y cada revisión se guarda."
+          "a": "Un motor de ajedrez completo revisa cada jugada en tu teléfono en lugar de en un servidor. Primero hace un análisis rápido para que puedas empezar enseguida, luego llega el análisis profundo, y cada revisión se guarda."
         },
         {
           "q": "¿Qué es gratis y qué incluye Plus?",

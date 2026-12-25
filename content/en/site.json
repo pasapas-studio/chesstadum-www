@@ -9,9 +9,9 @@
     "badge_alt": "Get it on Google Play",
     "badge_width": 181,
     "legal": "Android, Google Play and the Google Play logo are trademarks of Google LLC.",
-    "hero_note": "Free to download on iPhone and Android.",
+    "hero_note": "Free to download. For iPhone with iOS 18 or later, and 64-bit phones with Android 9 or later.",
     "faq": {
-      "Which devices does it run on?": "Chesstadum runs on iPhone and on Android. The <a href=\"{support}\">support page</a> lists the system version each one needs."
+      "Which devices does it run on?": "Chesstadum runs on iPhone with iOS 18 or later, and on 64-bit Android phones with Android 9 or later."
     }
   },
   "tagline": "Play stronger chess.",
@@ -43,9 +43,9 @@
     "home": "Back to Chesstadum"
   },
   "home": {
-    "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your iPhone, Lessons, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.",
+    "description": "Chesstadum turns your chess.com and lichess games into training. Every game reviewed on your phone, Lessons, puzzles and drills from your own mistakes, and a daily session aimed at your weak spots. No account.<!--if:play_store--> For iPhone and Android.<!--endif-->",
     "hero": {
-      "sub": "Every game you play on chess.com or lichess, reviewed on your iPhone and turned into a daily session aimed at your weak spots. Private, offline, no account.",
+      "sub": "Every game you play on chess.com or lichess, reviewed on your phone and turned into a daily session aimed at your weak spots. Private, offline, no account.",
       "note": "Free to download. For iPhone, iOS 18 or later."
     },
     "screens": {
@@ -70,7 +70,7 @@
           "text": "Type your chess.com or lichess username. Chesstadum fetches your recent public games straight from the site and keeps up as you play. No account, no password."
         },
         {
-          "title": "Every game, reviewed on your iPhone",
+          "title": "Every game, reviewed on your phone",
           "text": "A chess engine on your device classifies every move, from Brilliant to Blunder, and explains what you missed. Nothing is uploaded."
         },
         {
@@ -179,12 +179,12 @@
     },
     "privacy": {
       "heading": "Everything stays on your phone",
-      "text": "Your games come straight from chess.com and lichess and are analyzed on your iPhone. There's no Chesstadum account, no ads and no tracking, and your games never go to our servers, because we don't have any.",
+      "text": "Your games come straight from chess.com and lichess and are analyzed on your phone. There's no Chesstadum account, no ads and no tracking, and your games never go to our servers, because we don't have any.",
       "points": [
         "No account or sign-up",
         "Analysis runs on your device, even offline",
-        "No ads, no tracking, no analytics",
-        "Purchases handled by Apple"
+        "No ads, no tracking",
+        "Purchases handled by Apple<!--if:play_store--> or Google Play<!--endif-->"
       ],
       "link": "Read the privacy policy"
     },
@@ -197,11 +197,11 @@
         },
         {
           "q": "Does it work offline?",
-          "a": "Yes. Reviews, puzzles and training all run on your iPhone. You only need a connection to fetch new games."
+          "a": "Yes. Reviews, puzzles and training all run on your phone. You only need a connection to fetch new games."
         },
         {
           "q": "Why does a review take a little while?",
-          "a": "A full chess engine reviews every move on your iPhone instead of on a server. A quick pass comes first so you can start right away, deeper passes follow, and every review is saved."
+          "a": "A full chess engine reviews every move on your phone instead of on a server. A quick pass comes first so you can start right away, deeper passes follow, and every review is saved."
         },
         {
           "q": "What's free, and what's in Plus?",

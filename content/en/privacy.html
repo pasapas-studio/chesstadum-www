@@ -1,4 +1,4 @@
-<!--{"title": "Privacy Policy", "heading": "Privacy Policy", "description": "How Chesstadum handles your information: no account, no servers, games fetched from chess.com and lichess and analyzed on your iPhone.", "updated": "December 3, 2026", "legal": true}-->
+<!--{"title": "Privacy Policy", "heading": "Privacy Policy", "description": "How Chesstadum handles your information: no account, no servers, games fetched from chess.com and lichess and analyzed on your phone.", "updated": "December 25, 2026", "legal": true}-->
 <p>This policy explains what happens to your information when you use Chesstadum, the chess training app for iPhone<!--if:play_store--> and Android<!--endif-->, together with its widgets and share extension (the “app”), and this website. Chesstadum is made by Pas a Pas Studio LLC (“we”, “us”). You can reach us at <a href="mailto:{email}">{email}</a>.</p>
 
 <div class="summary">
@@ -21,11 +21,13 @@
 <p>These requests go to chess.com and lichess, not to us. Like any website, those services receive the username being looked up, your IP address and standard technical details of the request; the app identifies itself to them as “Chesstadum-iOS”<!--if:play_store--> (“Chesstadum-Android” on Android)<!--endif-->. Their own privacy policies apply: <a href="https://www.chess.com/legal/privacy">chess.com</a> and <a href="https://lichess.org/privacy">lichess</a>. Chesstadum only reads public game data and never asks for your chess.com or lichess password.</p>
 
 <h2>2. Analysis and training data stay on your device</h2>
-<p>Every review runs on your iPhone, using a chess engine built into the app. Your usernames, games, reviews, puzzle progress and rating, streaks, weakness profile, challenges, mentor choice and settings are stored on your device, in storage that belongs to the app.</p>
-<p>The app shares part of that storage with its own widgets and share extension through an Apple “App Group”. This is a container on the same device that only Chesstadum’s own components can open; it isn’t a server and nothing in it leaves your device.</p>
+<p>Every review runs on your phone, using a chess engine built into the app. Your usernames, games, reviews, puzzle progress and rating, streaks, weakness profile, challenges, mentor choice and settings are stored on your device, in storage that belongs to the app.</p>
+<p><!--if:play_store-->On iPhone, the<!--endif--><!--if:!play_store-->The<!--endif--> app shares part of that storage with its own widgets and share extension through an Apple “App Group”. This is a container on the same device that only Chesstadum’s own components can open; it isn’t a server and nothing in it leaves your device.<!--if:play_store--> On Android, the widgets and the share screen are part of the app and use its own private storage.<!--endif--></p>
 
 <h2>3. Backups</h2>
 <p>Like any app’s data, Chesstadum’s data is included in your iPhone’s backups when you back up to iCloud or to a computer. Apple stores and protects those backups under your Apple Account and its settings; we have no access to them. The analysis cache is excluded from backups and rebuilt on the device. Chesstadum doesn’t use iCloud sync, so its data isn’t shared between your devices.</p>
+<!--if:play_store--><p>On Android, Chesstadum’s data isn’t backed up to your Google Account or transferred to a new phone. If you delete the app or change phones, you can import your games again, but your training progress starts over.</p>
+<!--endif-->
 
 <h2>4. Purchases</h2>
 <!--if:!play_store--><p>Chesstadum Plus is sold through Apple’s App Store. Apple processes the payment, and we never see your name, email address or payment details.</p>
@@ -34,7 +36,7 @@
 <p>On the App Store, this is declared as “Data Not Linked to You: Purchases”<!--if:play_store-->, and in Google Play’s Data safety section as purchase history, collected but not shared<!--endif-->.</p>
 
 <h2>5. Notifications, widgets and links</h2>
-<p>Daily reminders are local notifications scheduled on your iPhone; there’s no push server. Widgets read your progress from the App Group on your device. When you open the Terms, Privacy Policy or Support from the app, the page loads from this website in an in-app browser, and links to a game open it on chess.com or lichess.</p>
+<p>Daily reminders are local notifications scheduled on your phone; there’s no push server. Widgets read your progress from the app’s storage on your device. When you open the Terms, Privacy Policy or Support from the app, the page loads from this website in an in-app browser, and links to a game open it on chess.com or lichess.</p>
 
 <h2>6. What we don’t do</h2>
 <ul>
@@ -54,7 +56,7 @@
 <p>Chesstadum doesn’t currently include any crash reporting or usage statistics tools. If we add them in a future version, we’ll update this policy, and the App Store privacy details, before that version is released.</p>
 <!--endif-->
 <!--if:firebase-->
-<p>To make Chesstadum better, the app sends two kinds of anonymous information: crash reports, which help us find and fix bugs, and usage statistics, which show us which parts of the app people use so we can improve them. The widgets and the share extension send neither.</p>
+<p>To make Chesstadum better, the app sends two kinds of anonymous information: crash reports, which help us find and fix bugs, and usage statistics, which show us which parts of the app people use so we can improve them. <!--if:!play_store-->The widgets and the share extension send neither.<!--endif--><!--if:play_store-->On iPhone, the widgets and the share extension send neither. On Android, they’re part of the app, so the same settings apply to them.<!--endif--></p>
 <ul>
   <li><strong>Crash reports</strong> are on by default. When the app stops unexpectedly, it sends the stack trace, the device model, the system and app versions, a random installation identifier, which screen was open and whether the chess engine was working. You can turn them off in the app, in Profile, Privacy, Send crash reports.</li>
   <li><strong>Usage statistics</strong> are on by default, except in the European Union, the European Economic Area, the United Kingdom and Switzerland. There, they stay off unless you allow them: the app asks you during setup. We go by your App Store country<!--if:play_store--> or Play Store country<!--endif-->, or your device’s region when that isn’t available, and if neither is known we treat you as being in one of those regions. Wherever you are, you can turn them on or off at any time in Profile, Privacy, Share usage statistics. When they’re on, the app notes moments like finishing setup, importing games (only how many), opening a review, starting or finishing a daily session or a training mode, solving a puzzle, reaching a streak milestone, seeing the Plus offer, starting or completing a purchase (only which plan, not the price), answering the widget’s puzzle or opening a reminder. The analytics service adds the device model, the system and app versions, app sessions, a random app instance identifier and an approximate location, such as the country, derived from your IP address. If you turn them off, sending stops and the identifier and statistics stored on your device are reset.</li>
@@ -66,7 +68,7 @@
   <li><strong>RevenueCat</strong>, for purchases, as described in section 4.</li>
 </ul>
 <p>On the App Store, this is declared as “Data Not Linked to You”: Diagnostics, Identifiers, Usage Data and Location, alongside Purchases.</p>
-<!--if:play_store--><p>On Google Play, the Android app’s Data safety section declares the same data as collected, not shared with third parties and encrypted in transit: crash logs and diagnostics, app interactions, device or other IDs, approximate location and purchase history. The Android app uses the same Firebase Crashlytics and Google Analytics for Firebase setup as the iPhone app, with the same settings and the same regional default, and the same RevenueCat setup. It shows no ads, doesn’t use the advertising ID and has no account.</p>
+<!--if:play_store--><p>On Google Play, the Android app’s Data safety section declares this data as collected, not shared with third parties and encrypted in transit: user IDs (the chess.com or lichess usernames you enter, which the app sends only to those services, as described in section 1), crash logs and diagnostics, app interactions, device or other IDs, approximate location and purchase history. The Android app uses the same Firebase Crashlytics and Google Analytics for Firebase setup as the iPhone app, with the same settings and the same regional default, and the same RevenueCat setup. It shows no ads, doesn’t use the advertising ID and has no account.</p>
 <!--endif--><!--endif-->
 
 <h2>8. This website</h2>
