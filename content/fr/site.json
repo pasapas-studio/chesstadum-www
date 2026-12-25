@@ -5,6 +5,15 @@
   "badge_locale": "fr-fr",
   "badge_width": 171,
   "badge_alt": "Télécharger dans l’App Store",
+  "play_store": {
+    "badge_alt": "Disponible sur Google Play",
+    "badge_width": 182,
+    "legal": "Android, Google Play et le logo Google Play sont des marques de Google LLC.",
+    "hero_note": "Téléchargement gratuit sur iPhone et Android.",
+    "faq": {
+      "Sur quels appareils ça marche ?": "Chesstadum tourne sur iPhone et sur Android. La version du système qu’il te faut est indiquée sur la <a href=\"{support}\">page d’assistance</a>."
+    }
+  },
   "tagline": "Progresse aux échecs.",
   "line": "Tes parties ont beaucoup à t’apprendre. Chesstadum en tire les leçons pour toi.",
   "og_alt": "Chesstadum : progresse aux échecs.",

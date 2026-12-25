@@ -44,12 +44,21 @@ def load_strings(lang):
     return json.loads((ROOT / "content" / lang / "site.json").read_text())
 
 
-def apply_flags(text):
-    """Keeps <!--if:flag--> blocks when the flag is on in config.json, and <!--if:!flag--> ones when it's off."""
+def flag(name):
+    return bool(CONFIG["flags"].get(name))
+
+
+def apply_flags(text, marker=("<!--", "-->"), trailing=""):
+    """Keeps <!--if:flag--> blocks when the flag is on in config.json, and <!--if:!flag--> ones when it's off.
+    Blocks can nest, and stylesheets use /*if:flag*/ … /*endif*/ instead."""
+    open_, close = map(re.escape, marker)
+    innermost = re.compile(rf"{open_}if:(!?)(\w+){close}((?:(?!{open_}if:).)*?){open_}endif{close}{trailing}", re.S)
     def keep(match):
-        negate, flag, body = match.group(1) == "!", match.group(2), match.group(3)
-        return body if bool(CONFIG["flags"].get(flag)) != negate else ""
-    return re.sub(r"<!--if:(!?)(\w+)-->(.*?)<!--endif-->", keep, text, flags=re.S)
+        negate, name, body = match.group(1) == "!", match.group(2), match.group(3)
+        return body if flag(name) != negate else ""
+    while (applied := innermost.sub(keep, text)) != text:
+        text = applied
+    return text
 
 
 def load_fragment(lang, page):
@@ -61,8 +70,9 @@ def load_fragment(lang, page):
 
 def fill_links(lang, text):
     """Replaces {privacy}, {terms}, {support} and {acknowledgements} with the page's path in this
-    language, and {email} and {app_store_url} with their values from config.json."""
+    language, and {email}, {app_store_url} and {play_store_url} with their values from config.json."""
     text = text.replace("{email}", CONFIG["support_email"]).replace("{app_store_url}", CONFIG["app_store_url"])
+    text = text.replace("{play_store_url}", CONFIG["play_store_url"])
     for p in PAGES:
         text = text.replace("{" + p + "}", page_path(lang, p))
     return text
@@ -89,6 +99,15 @@ def badge(t, extra_class=""):
     return (f'<a class="badge {extra_class}" href="{CONFIG["app_store_url"]}">'
             f'<picture><source srcset="/img/badges/{lang}-white.svg" media="(prefers-color-scheme: dark)">'
             f'<img src="/img/badges/{lang}-black.svg" width="{t["badge_width"]}" height="54" alt="{esc(t["badge_alt"])}"></picture></a>')
+
+
+def badges(t):
+    """The App Store badge, followed by Google Play's when flags.play_store is on."""
+    if not flag("play_store"):
+        return badge(t)
+    play = t["play_store"]
+    return (badge(t) + f'<a class="badge" href="{CONFIG["play_store_url"]}">'
+            f'<img src="/img/badges/{t["badge_locale"]}-google-play.png" width="{play["badge_width"]}" height="54" alt="{esc(play["badge_alt"])}"></a>')
 
 
 def wordmark(tag="span", extra=""):
@@ -171,7 +190,7 @@ def layout(lang, page, t, title, description, body, page_class=""):
     <nav class="footer-nav" aria-label="{esc(t['footer']['label'])}">{footer_links}<a href="mailto:{CONFIG['support_email']}">{esc(CONFIG['support_email'])}</a></nav>
   </div>
   <div class="wrap fineprint">
-    <p>{t['footer']['legal']}</p>
+    <p>{t['footer']['legal']}{' ' + t['play_store']['legal'] if flag('play_store') else ''}</p>
     <p>© {CONFIG['copyright_year']} {esc(CONFIG['copyright_holder'])}</p>
   </div>
 </footer>
@@ -209,8 +228,13 @@ def home(lang, t):
         f'<h3>{esc(m["name"])}</h3><p class="mentor-tagline">{esc(m["tagline"])}</p><p>{esc(m["text"])}</p></li>'
         for m in h["mentors"]["items"])
     privacy_points = "".join(f"<li>{esc(p)}</li>" for p in h["privacy"]["points"])
+    note = h["hero"]["note"]
+    answers = {}
+    if flag("play_store"):
+        note = t["play_store"]["hero_note"]
+        answers = t["play_store"]["faq"]
     faq = "".join(
-        f'<details><summary>{esc(q["q"])}</summary><div class="answer"><p>{q["a"]}</p></div></details>'
+        f'<details><summary>{esc(q["q"])}</summary><div class="answer"><p>{answers.get(q["q"], q["a"])}</p></div></details>'
         for q in h["faq"]["items"])
     body = f"""
 <section class="hero">
@@ -220,7 +244,7 @@ def home(lang, t):
       <h1>{wordmark()}<span class="visually-hidden"> · </span><span class="tagline">{esc(t['tagline'])}</span></h1>
       <p class="lede">{esc(t['line'])}</p>
       <p class="hero-sub">{esc(h['hero']['sub'])}</p>
-      <div class="cta-row">{badge(t)}<p class="cta-note">{esc(h['hero']['note'])}</p></div>
+      <div class="cta-row">{badges(t)}<p class="cta-note">{esc(note)}</p></div>
     </div>
     <div class="hero-art">{shot('01-today', eager=True)}</div>
   </div>
@@ -274,7 +298,7 @@ def home(lang, t):
     <img src="/img/app-icon-256.webp" width="96" height="96" alt="" loading="lazy">
     <h2>{esc(h['closing']['heading'])}</h2>
     <p>{esc(t['line'])}</p>
-    {badge(t)}
+    {f'<div class="badges">{badges(t)}</div>' if flag("play_store") else badge(t)}
   </div>
 </section>
 """
@@ -346,10 +370,12 @@ def sitemap():
 def build():
     global ASSET_VERSION
     import hashlib
-    ASSET_VERSION = hashlib.sha256((ROOT / "static" / "css" / "site.css").read_bytes()).hexdigest()[:10]
+    css = apply_flags((ROOT / "static" / "css" / "site.css").read_text(), ("/*", "*/"), trailing=r"\n?")
+    ASSET_VERSION = hashlib.sha256(css.encode()).hexdigest()[:10]
     if OUT.exists():
         shutil.rmtree(OUT)
     shutil.copytree(ROOT / "static", OUT)
+    (OUT / "css" / "site.css").write_text(css)
     strings = {lang: load_strings(lang) for lang in LANGS}
     for lang in LANGS:
         t = strings[lang]

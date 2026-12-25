@@ -2,13 +2,16 @@
 <div class="contact-card">
   <p><strong>Besoin d’un coup de main ?</strong> Écris-nous et nous te répondrons dès que possible.</p>
   <p><a class="button" href="mailto:{email}?subject=Assistance%20Chesstadum">{email}</a></p>
-  <p>Indique si possible ton modèle d’iPhone et ta version d’iOS, et joins une capture d’écran si quelque chose ne s’affiche pas bien.</p>
-</div>
+<!--if:!play_store-->  <p>Indique si possible ton modèle d’iPhone et ta version d’iOS, et joins une capture d’écran si quelque chose ne s’affiche pas bien.</p>
+<!--endif--><!--if:play_store-->  <p>Indique si possible le modèle de ton téléphone et sa version du système (iOS ou Android), et joins une capture d’écran si quelque chose ne s’affiche pas bien.</p>
+<!--endif--></div>
 
 <h2>Configuration requise</h2>
 <p>Chesstadum est conçu pour iPhone et nécessite <strong>iOS 18 ou version ultérieure</strong>. Pour importer tes parties, il te faut un pseudo chess.com ou lichess et une connexion Internet ; les analyses, les puzzles et l’entraînement fonctionnent ensuite hors ligne.</p>
 
-<h2>Questions fréquentes</h2>
+<!--if:play_store--><p>Chesstadum est aussi disponible sur Android, via <a href="{play_store_url}">Google Play</a>, à partir d’<strong>Android 9</strong>.</p>
+
+<!--endif--><h2>Questions fréquentes</h2>
 <div class="faq">
 <details>
   <summary>Comment importer mes parties ?</summary>
@@ -29,13 +32,15 @@
   <div class="answer">
     <p>Les abonnements sont gérés par Apple. Sur ton iPhone, ouvre <strong>Réglages</strong>, touche ton nom, puis <strong>Abonnements</strong>, et choisis Chesstadum. Pour ne pas être débité, résilie au moins 24 heures avant la fin de ton essai gratuit ou de la période en cours. Tu gardes Plus jusqu’à cette date. Supprimer l’app ne résilie pas l’abonnement.</p>
     <p>Pour un remboursement, rends-toi sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Les remboursements sont décidés par Apple : nous ne pouvons pas les effectuer nous-mêmes.</p>
-  </div>
+<!--if:play_store-->    <p>Sur Android, c’est Google Play qui gère les abonnements. Ouvre l’app <strong>Play Store</strong>, touche ton icône de profil, puis <strong>Paiements et abonnements</strong>, puis <strong>Abonnements</strong>, et choisis Chesstadum Plus. La règle des 24 heures est la même, et c’est Google Play qui décide des remboursements, selon ses propres règles.</p>
+<!--endif-->  </div>
 </details>
 <details>
   <summary>Comment restaurer mes achats ?</summary>
   <div class="answer">
     <p>Vérifie que tu es connecté à l’App Store avec le compte Apple qui a acheté Chesstadum Plus. Ouvre ensuite <strong>Profil</strong> dans l’app et touche <strong>Restaurer les achats</strong> dans la section Plus. Tu le trouveras aussi sur l’écran de Plus.</p>
-  </div>
+<!--if:play_store-->    <p>Sur Android, vérifie que le Play Store est connecté au compte Google qui a acheté Plus, puis touche <strong>Restaurer les achats</strong> sur l’écran de Plus. Un achat fait sur iPhone ne se restaure pas sur Android, et inversement.</p>
+<!--endif-->  </div>
 </details>
 <details>
   <summary>Où sont mes données, et sont-elles sauvegardées ?</summary>
@@ -52,8 +57,10 @@
 <details>
   <summary>Puis-je utiliser Chesstadum sur iPad ou Android ?</summary>
   <div class="answer">
-    <p>Chesstadum est conçu pour iPhone. Il n’existe pas de version iPad ou Android pour le moment.</p>
-  </div>
+<!--if:!play_store-->    <p>Chesstadum est conçu pour iPhone. Il n’existe pas de version iPad ou Android pour le moment.</p>
+<!--endif--><!--if:play_store-->    <p>Chesstadum est disponible sur iPhone, via l’App Store, et sur Android, via <a href="{play_store_url}">Google Play</a>. Pas de version iPad pour le moment.</p>
+    <p>Comme il n’y a pas de compte Chesstadum, Plus reste attaché à la boutique où tu l’as acheté : ton compte Apple sur iPhone, ton compte Google sur Android. Un achat sur l’un ne débloque pas Plus sur l’autre, et ta progression reste sur le téléphone où tu l’as faite.</p>
+<!--endif-->  </div>
 </details>
 </div>
 

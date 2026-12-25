@@ -2,13 +2,16 @@
 <div class="contact-card">
   <p><strong>Need a hand?</strong> Write to us and we’ll get back to you as soon as we can.</p>
   <p><a class="button" href="mailto:{email}?subject=Chesstadum%20support">{email}</a></p>
-  <p>It helps to include your iPhone model and iOS version, and a screenshot if something looks wrong.</p>
-</div>
+<!--if:!play_store-->  <p>It helps to include your iPhone model and iOS version, and a screenshot if something looks wrong.</p>
+<!--endif--><!--if:play_store-->  <p>It helps to include your phone model and its system version (iOS or Android), and a screenshot if something looks wrong.</p>
+<!--endif--></div>
 
 <h2>Requirements</h2>
 <p>Chesstadum is made for iPhone and needs <strong>iOS 18 or later</strong>. To import games you need a chess.com or lichess username and an internet connection; reviews, puzzles and training then work offline.</p>
 
-<h2>Frequently asked questions</h2>
+<!--if:play_store--><p>Chesstadum is also on Android, from <a href="{play_store_url}">Google Play</a>, and needs <strong>Android 9 or later</strong>.</p>
+
+<!--endif--><h2>Frequently asked questions</h2>
 <div class="faq">
 <details>
   <summary>How do I import my games?</summary>
@@ -29,13 +32,15 @@
   <div class="answer">
     <p>Subscriptions are handled by Apple. On your iPhone, open <strong>Settings</strong>, tap your name, then <strong>Subscriptions</strong>, and choose Chesstadum. To avoid being charged, cancel at least 24 hours before the end of your free trial or the current period. You keep Plus until that date. Deleting the app doesn’t cancel a subscription.</p>
     <p>For a refund, go to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. Refunds are decided by Apple, so we can’t issue them ourselves.</p>
-  </div>
+<!--if:play_store-->    <p>On Android, subscriptions are handled by Google Play. Open the <strong>Play Store</strong> app, tap your profile icon, then <strong>Payments &amp; subscriptions</strong>, then <strong>Subscriptions</strong>, and choose Chesstadum Plus. The same 24-hour rule applies, and refunds are decided by Google Play under its own policies.</p>
+<!--endif-->  </div>
 </details>
 <details>
   <summary>How do I restore my purchases?</summary>
   <div class="answer">
     <p>Make sure you’re signed in to the App Store with the Apple Account you used to buy Chesstadum Plus. Then open <strong>Profile</strong> in the app and tap <strong>Restore purchases</strong> in the Plus section. You’ll also find it on the Plus screen.</p>
-  </div>
+<!--if:play_store-->    <p>On Android, make sure the Play Store is signed in with the Google Account you used to buy Plus, then tap <strong>Restore purchases</strong> on the Plus screen. A purchase made on iPhone can’t be restored on Android, or the other way round.</p>
+<!--endif-->  </div>
 </details>
 <details>
   <summary>Where is my data, and is it backed up?</summary>
@@ -52,8 +57,10 @@
 <details>
   <summary>Can I use Chesstadum on iPad or Android?</summary>
   <div class="answer">
-    <p>Chesstadum is made for iPhone. There’s no iPad or Android version for now.</p>
-  </div>
+<!--if:!play_store-->    <p>Chesstadum is made for iPhone. There’s no iPad or Android version for now.</p>
+<!--endif--><!--if:play_store-->    <p>Chesstadum is on iPhone, from the App Store, and on Android, from <a href="{play_store_url}">Google Play</a>. There’s no iPad version for now.</p>
+    <p>Since there’s no Chesstadum account, Plus stays with the store you bought it from: your Apple Account on iPhone, or your Google Account on Android. Buying Plus on one doesn’t unlock it on the other, and your progress stays on the phone where you made it.</p>
+<!--endif-->  </div>
 </details>
 </div>
 
