@@ -143,7 +143,7 @@
           "screen": "06-homescreen",
           "eyebrow": "Widgets",
           "title": "Resuelve sin abrir la app",
-          "text": "Widgets para la pantalla de inicio y la pantalla bloqueada, incluido un problema del día que resuelves en el propio widget. Un recordatorio por la mañana y tu racha diaria te ayudan a mantener el hábito."
+          "text": "<!--if:!play_store-->Widgets para la pantalla de inicio y la pantalla bloqueada, incluido un problema del día que resuelves en el propio widget.<!--endif--><!--if:play_store-->Widgets para la pantalla de inicio en iPhone y Android, incluido un problema del día que resuelves en el propio widget, y también para la pantalla bloqueada en iPhone.<!--endif--> Un recordatorio por la mañana y tu racha diaria te ayudan a mantener el hábito."
         },
         {
           "screen": "07-challenge",

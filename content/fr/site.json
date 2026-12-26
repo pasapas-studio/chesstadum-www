@@ -143,7 +143,7 @@
           "screen": "06-homescreen",
           "eyebrow": "Widgets",
           "title": "Résous sans ouvrir l’app",
-          "text": "Des widgets pour l’écran d’accueil et l’écran verrouillé, dont un puzzle du jour que tu résous directement dans le widget. Un rappel le matin et ta série t’aident à garder le rythme."
+          "text": "<!--if:!play_store-->Des widgets pour l’écran d’accueil et l’écran verrouillé, dont un puzzle du jour que tu résous directement dans le widget.<!--endif--><!--if:play_store-->Des widgets pour l’écran d’accueil sur iPhone et Android, dont un puzzle du jour que tu résous directement dans le widget, et d’autres pour l’écran verrouillé sur iPhone.<!--endif--> Un rappel le matin et ta série t’aident à garder le rythme."
         },
         {
           "screen": "07-challenge",

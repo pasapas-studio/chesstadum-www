@@ -143,7 +143,7 @@
           "screen": "06-homescreen",
           "eyebrow": "Widgets",
           "title": "Solve from your Home Screen",
-          "text": "Home Screen and Lock Screen widgets, including a daily puzzle you answer right in the widget. A morning reminder and a day streak keep the habit going."
+          "text": "<!--if:!play_store-->Home Screen and Lock Screen widgets, including a daily puzzle you answer right in the widget.<!--endif--><!--if:play_store-->Home screen widgets on iPhone and Android, including a daily puzzle you answer right in the widget, plus Lock Screen widgets on iPhone.<!--endif--> A morning reminder and a day streak keep the habit going."
         },
         {
           "screen": "07-challenge",
